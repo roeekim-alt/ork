@@ -168,6 +168,23 @@
   .whatsapp{display:block;text-align:center;background:#25D366;color:#07150d;padding:1rem;text-decoration:none;font-weight:700;transition:.3s}
   .whatsapp:hover{background:#4ee07f;transform:translateY(-2px)}
   .success{display:none;border:1px solid var(--gold);background:rgba(201,168,76,.1);color:var(--gold);padding:.9rem 1.2rem;text-align:center;font-size:.92rem}
+  .form-privacy{font-size:.76rem;color:var(--slate);line-height:1.7}
+  .form-privacy a,.legal-links a{color:var(--gold-light)}
+  .legal-links{display:flex;gap:1.2rem;flex-wrap:wrap;margin-bottom:1rem;font-size:.82rem}
+  .legal{max-width:850px;border:none;background:var(--deep);color:var(--off);padding:2rem;line-height:1.8}
+  .legal::backdrop{background:rgba(0,0,0,.72)}
+  .legal h2,.legal h3{color:var(--gold-light);margin:1rem 0 .4rem}
+  .legal h2{margin-top:0}.legal p,.legal li{font-size:.9rem}.legal ul{padding-right:1.2rem}
+  .close-dialog{float:left;background:var(--gold);color:var(--navy);border:0;padding:.55rem 1rem;cursor:pointer;font-weight:700}
+  .access-btn{position:fixed;left:18px;bottom:18px;z-index:1100;width:54px;height:54px;border-radius:50%;border:2px solid #fff;background:#1657b8;color:#fff;font-size:1.7rem;cursor:pointer;box-shadow:0 4px 18px rgba(0,0,0,.35)}
+  .access-panel{position:fixed;left:18px;bottom:82px;z-index:1099;width:240px;background:#fff;color:#101522;padding:1rem;box-shadow:0 6px 24px rgba(0,0,0,.4);display:none}
+  .access-panel.open{display:block}.access-panel h3{font-size:1rem;margin-bottom:.7rem}
+  .access-panel button{width:100%;margin:.25rem 0;padding:.55rem;background:#123d7a;color:#fff;border:0;cursor:pointer;font-family:inherit}
+  body.a11y-large{font-size:120%}body.a11y-links a{text-decoration:underline!important;text-decoration-thickness:2px!important}
+  body.a11y-contrast{filter:contrast(1.35)}
+  .cookie-banner{position:fixed;right:1rem;left:1rem;bottom:1rem;z-index:1050;max-width:720px;margin:auto;background:#fff;color:#111;padding:1rem 1.2rem;box-shadow:0 5px 25px rgba(0,0,0,.45);display:none;line-height:1.6}
+  .cookie-banner.show{display:block}.cookie-actions{display:flex;gap:.7rem;margin-top:.7rem;flex-wrap:wrap}
+  .cookie-actions button{padding:.55rem 1rem;border:1px solid #123d7a;cursor:pointer}.cookie-accept{background:#123d7a;color:#fff}.cookie-reject{background:#fff;color:#123d7a}
 
   /* FOOTER */
   footer{background:#060a14;padding:2.2rem 4rem;border-top:1px solid rgba(201,168,76,.1)}
@@ -453,6 +470,7 @@
         </div>
         <button type="submit" class="submit">שלחו לבדיקת זכאות ←</button>
         <a class="whatsapp" href="https://wa.me/972548061113?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%91%D7%93%D7%95%D7%A7%20%D7%96%D7%9B%D7%90%D7%95%D7%AA%20%D7%9C%D7%9E%D7%A1%D7%9C%D7%95%D7%9C%20Runway" target="_blank" rel="noopener">שלחו לנו הודעה ב־WhatsApp</a>
+        <p class="form-privacy">מסירת הפרטים היא מרצונכם ונועדה לצורך יצירת קשר ובדיקת זכאות. המידע יועבר באמצעות FormSubmit ויישמר בתיבת הדוא״ל של O.R.K. בשליחת הטופס אתם מאשרים את <a href="#" data-dialog="privacyDialog">מדיניות הפרטיות</a>.</p>
       </form>
     </div>
   </div>
@@ -463,12 +481,39 @@
     <div class="foot-logo"><span class="ltr">O.R.K</span></div>
     <p class="foot-copy">© 2026 <span class="ltr">O.R.K</span> יעוץ כלכלי ויזמות. כל הזכויות שמורות.</p>
   </div>
+  <div class="legal-links"><a href="#" data-dialog="privacyDialog">מדיניות פרטיות ועוגיות</a><a href="#" data-dialog="termsDialog">תנאי שימוש</a><a href="#" data-dialog="accessDialog">הצהרת נגישות</a></div>
   <p class="disclaimer">
     המידע בעמוד זה מבוסס על פרסומי רשות החדשנות ונהלי מסלול הטבה מס׳ 1 – קרן המו״פ ונוהל 200-08, נכון למועד העדכון,
     ומהווה מידע כללי בלבד. אין בו משום ייעוץ משפטי, פיננסי או התחייבות לאישור מענק. תנאי הזכאות, השיעורים והתקרות
     כפופים להוראות המסלול, לנהליו ולהחלטות ועדת המחקר. בכל מקרה של סתירה – גוברות הוראות רשות החדשנות.
   </p>
 </footer>
+
+<dialog class="legal" id="privacyDialog">
+  <button class="close-dialog" type="button">סגירה</button><h2>מדיניות פרטיות ועוגיות</h2>
+  <p>עודכן לאחרונה: 2 באוגוסט 2026. בעל השליטה במידע הוא O.R.K יעוץ כלכלי ויזמות. לפניות בנושא פרטיות: <a href="mailto:roeekim@gmail.com">roeekim@gmail.com</a>.</p>
+  <h3>המידע שאנו אוספים ומטרותיו</h3><p>בעת מילוי הטופס עשויים להיאסף שם, טלפון, דוא״ל, שם חברה ופרטים שתבחרו למסור. מסירת המידע אינה חובה חוקית, אך בלעדיו לא נוכל לחזור אליכם. המידע ישמש למענה לפנייה, בדיקת התאמה לשירות, תיאום שיחה וניהול הקשר העסקי.</p>
+  <h3>העברת מידע ושמירתו</h3><p>הטופס מופעל באמצעות FormSubmit, ולכן המידע מועבר דרך שירות זה אל תיבת Gmail של O.R.K. מידע עשוי להימסר לספקים טכנולוגיים הנדרשים להפעלת האתר והדוא״ל, או לרשות מוסמכת כאשר קיימת חובה בדין. המידע יישמר רק למשך הזמן הנדרש למטרות אלה ולצרכים משפטיים סבירים.</p>
+  <h3>זכויותיכם</h3><p>ניתן לפנות אלינו כדי לבקש לעיין במידע, לתקנו או למחקו, בכפוף לדין. אין למסור בטופס מידע רפואי, פיננסי, סיסמאות או מידע רגיש שאינו נחוץ.</p>
+  <h3>עוגיות וטכנולוגיות מקומיות</h3><p>האתר אינו מפעיל כלי פרסום או אנליטיקה. הוא משתמש באחסון מקומי חיוני כדי לזכור את בחירת העוגיות והעדפות הנגישות. גופני Google עשויים ליצור חיבור לשרתי Google ולקבל נתונים טכניים כגון כתובת IP. ניתן לחסום אחסון או משאבים חיצוניים בהגדרות הדפדפן.</p>
+</dialog>
+<dialog class="legal" id="termsDialog">
+  <button class="close-dialog" type="button">סגירה</button><h2>תנאי שימוש</h2>
+  <p>השימוש באתר מהווה הסכמה לתנאים אלה. האתר מספק מידע כללי בלבד ואינו מהווה ייעוץ משפטי, פיננסי, חשבונאי או התחייבות לזכאות, לקבלת מענק או לתוצאה כלשהי.</p>
+  <p>המשתמש אחראי לבדוק את המידע מול המקורות הרשמיים ולהימנע משימוש בלתי חוקי באתר. התכנים והעיצוב מוגנים בזכויות O.R.K או בעלי הזכויות הרלוונטיים, ואין להעתיקם או לעשות בהם שימוש מסחרי ללא רשות.</p>
+  <p>האתר ושירותי צד שלישי מוצעים כפי שהם. O.R.K אינה אחראית לתקלות, להפסקות שירות, לקישורים חיצוניים או לנזק עקיף, בכפוף לכל דין. הדין החל הוא דין מדינת ישראל וסמכות השיפוט תהיה לבתי המשפט המוסמכים בישראל.</p>
+</dialog>
+<dialog class="legal" id="accessDialog">
+  <button class="close-dialog" type="button">סגירה</button><h2>הצהרת נגישות</h2>
+  <p>אנו פועלים לשפר את נגישות האתר ולאפשר שימוש נוח לאנשים עם מוגבלות. באתר קיימים מבנה כותרות, תמיכה במקלדת, התאמה למסכים שונים וכלי להגדלת טקסט, ניגודיות והדגשת קישורים.</p>
+  <p>הכלי אינו מבטיח לבדו עמידה מלאה בתקן ישראלי 5568. אם נתקלתם בקושי, פנו אל רועי קמחי בטלפון <a href="tel:+972548061113">054-8061113</a> או בדוא״ל <a href="mailto:roeekim@gmail.com">roeekim@gmail.com</a>, בצירוף תיאור התקלה והעמוד הרלוונטי.</p>
+</dialog>
+
+<button class="access-btn" id="accessBtn" type="button" aria-label="פתיחת תפריט נגישות" aria-expanded="false">♿</button>
+<div class="access-panel" id="accessPanel" role="dialog" aria-label="אפשרויות נגישות">
+  <h3>אפשרויות נגישות</h3><button type="button" data-a11y="large">הגדלת טקסט</button><button type="button" data-a11y="contrast">ניגודיות גבוהה</button><button type="button" data-a11y="links">הדגשת קישורים</button><button type="button" data-a11y="reset">איפוס התאמות</button>
+</div>
+<div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="העדפות עוגיות"><strong>פרטיות ועוגיות</strong><p>האתר משתמש באחסון מקומי חיוני לשמירת העדפות. אין באתר עוגיות פרסום או אנליטיקה.</p><div class="cookie-actions"><button class="cookie-accept" type="button" data-cookie="accept">מאשר/ת</button><button class="cookie-reject" type="button" data-cookie="reject">המשך ללא אחסון העדפות</button><button type="button" data-dialog="privacyDialog">למדיניות המלאה</button></div></div>
 
 <script>
   // Reveal on scroll
@@ -502,6 +547,24 @@
     verdict.innerHTML = txt + ' <a href="#contact" style="color:var(--gold)">בדקו איתנו זכאות מלאה ←</a>';
     verdict.classList.add('show');
   }
+
+  // Legal dialogs
+  document.querySelectorAll('[data-dialog]').forEach(link=>link.addEventListener('click', e=>{
+    e.preventDefault(); document.getElementById(link.dataset.dialog).showModal();
+  }));
+  document.querySelectorAll('.close-dialog').forEach(btn=>btn.addEventListener('click', ()=>btn.closest('dialog').close()));
+
+  // Accessibility controls
+  const accessBtn=document.getElementById('accessBtn'), accessPanel=document.getElementById('accessPanel');
+  accessBtn.addEventListener('click',()=>{const open=accessPanel.classList.toggle('open');accessBtn.setAttribute('aria-expanded',open);});
+  const applyA11y=()=>{const prefs=JSON.parse(localStorage.getItem('orkA11y')||'{}');document.body.classList.toggle('a11y-large',!!prefs.large);document.body.classList.toggle('a11y-contrast',!!prefs.contrast);document.body.classList.toggle('a11y-links',!!prefs.links);};
+  document.querySelectorAll('[data-a11y]').forEach(btn=>btn.addEventListener('click',()=>{let prefs=JSON.parse(localStorage.getItem('orkA11y')||'{}');const key=btn.dataset.a11y;if(key==='reset')prefs={};else prefs[key]=!prefs[key];localStorage.setItem('orkA11y',JSON.stringify(prefs));applyA11y();}));
+  applyA11y();
+
+  // Cookie/local-storage notice
+  const cookieBanner=document.getElementById('cookieBanner');
+  if(!localStorage.getItem('orkCookieChoice'))cookieBanner.classList.add('show');
+  document.querySelectorAll('[data-cookie]').forEach(btn=>btn.addEventListener('click',()=>{if(btn.dataset.cookie==='accept')localStorage.setItem('orkCookieChoice','accepted');cookieBanner.classList.remove('show');}));
 
 </script>
 </body>
