@@ -118,6 +118,8 @@ select option{background:var(--deep)}
 .submit{background:var(--gold);color:var(--navy);border:none;padding:1.05rem;width:100%;font-family:'Heebo',sans-serif;
   font-weight:700;font-size:1rem;letter-spacing:.05em;cursor:pointer;transition:.3s;clip-path:polygon(8px 0%,100% 0%,calc(100% - 8px) 100%,0% 100%)}
 .submit:hover{background:var(--gold-light)}
+.whatsapp-submit{display:block;margin-top:12px;padding:15px;text-align:center;background:#25d366;color:#07140c;text-decoration:none;font-weight:700;transition:.25s}
+.whatsapp-submit:hover{background:#49df7c;transform:translateY(-1px)}
 .success{display:none;border:1px solid var(--gold);color:var(--gold);background:rgba(201,168,76,.08);padding:1rem;text-align:center;margin-top:1rem}
 .privacy-note{font-size:.78rem;color:var(--slate);text-align:center;margin-top:1rem;line-height:1.8}
 
@@ -369,15 +371,20 @@ footer{background:#060a14;padding:2rem 3rem;display:flex;justify-content:space-b
       <p class="lead">השאירו פרטים ונחזור אליכם לשיחת אבחון ראשונית <strong style="color:var(--gold)">ללא עלות</strong> — נבחן את הענף, האזור המבוקש והיתכנות הניקוד.</p>
     </div>
     <div class="form-wrap reveal">
-      <form id="leadForm">
+      <form id="leadForm" action="https://formsubmit.co/roeekim@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="פנייה חדשה מאתר O.R.K — הוראת מנכ״ל 6.2">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_next" value="https://roeekim-alt.github.io/ork/?sent=1#contact">
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
         <div class="f-row">
-          <div class="f-group"><label for="name">שם מלא *</label><input id="name" type="text" required placeholder="ישראל ישראלי"></div>
-          <div class="f-group"><label for="phone">טלפון *</label><input id="phone" type="tel" required placeholder="050-0000000"></div>
+          <div class="f-group"><label for="name">שם מלא *</label><input id="name" name="שם מלא" type="text" required placeholder="ישראל ישראלי"></div>
+          <div class="f-group"><label for="phone">טלפון *</label><input id="phone" name="טלפון" type="tel" required placeholder="050-0000000"></div>
         </div>
-        <div class="f-group"><label for="email">דואר אלקטרוני</label><input id="email" type="email" placeholder="name@email.com"></div>
+        <div class="f-group"><label for="email">דואר אלקטרוני</label><input id="email" name="דואר אלקטרוני" type="email" placeholder="name@email.com"></div>
         <div class="f-row">
           <div class="f-group"><label for="sector">ענף הפעילות</label>
-            <select id="sector">
+            <select id="sector" name="ענף הפעילות">
               <option value="">בחרו ענף...</option>
               <option>מזון ומשקאות</option>
               <option>מתכת ומכונות</option>
@@ -390,7 +397,7 @@ footer{background:#060a14;padding:2rem 3rem;display:flex;justify-content:space-b
             </select>
           </div>
           <div class="f-group"><label for="stage">שלב הפרויקט</label>
-            <select id="stage">
+            <select id="stage" name="שלב הפרויקט">
               <option value="">בחרו שלב...</option>
               <option>רעיון ראשוני</option>
               <option>מפעל קיים שמעוניין להתרחב</option>
@@ -400,9 +407,10 @@ footer{background:#060a14;padding:2rem 3rem;display:flex;justify-content:space-b
           </div>
         </div>
         <div class="f-group"><label for="msg">ספרו לנו בקצרה על הפרויקט</label>
-          <textarea id="msg" placeholder="מה המפעל מייצר? כמה שטח נדרש? לאיזה אזור אתם מכוונים?..."></textarea>
+          <textarea id="msg" name="תיאור הפרויקט" placeholder="מה המפעל מייצר? כמה שטח נדרש? לאיזה אזור אתם מכוונים?..."></textarea>
         </div>
-        <button type="submit" class="submit">שלחו פנייה ←</button>
+        <button type="submit" class="submit">שלחו פנייה למייל ←</button>
+        <a class="whatsapp-submit" href="https://wa.me/972548061113?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%91%D7%93%D7%95%D7%A7%20%D7%94%D7%AA%D7%90%D7%9E%D7%94%20%D7%9C%D7%94%D7%A7%D7%A6%D7%90%D7%AA%20%D7%A7%D7%A8%D7%A7%D7%A2%20%D7%9C%D7%AA%D7%A2%D7%A9%D7%99%D7%99%D7%94%20%D7%91%D7%A4%D7%98%D7%95%D7%A8%20%D7%9E%D7%9E%D7%9B%D7%A8%D7%96" target="_blank" rel="noopener">שלחו הודעה ב‑WhatsApp</a>
         <div class="success" id="okMsg">✓ הפנייה נשלחה בהצלחה! ניצור איתכם קשר בהקדם.</div>
         <p class="privacy-note">הפרטים ישמשו ליצירת קשר בלבד ולא יועברו לגורם שלישי.</p>
       </form>
@@ -423,11 +431,9 @@ footer{background:#060a14;padding:2rem 3rem;display:flex;justify-content:space-b
 <script>
 const obs=new IntersectionObserver(es=>{es.forEach((e,i)=>{if(e.isIntersecting)setTimeout(()=>e.target.classList.add('visible'),i*70)})},{threshold:.1});
 document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
-document.getElementById('leadForm').addEventListener('submit',e=>{
-  e.preventDefault();
-  const b=e.target.querySelector('.submit');b.textContent='שולח...';b.disabled=true;
-  setTimeout(()=>{document.getElementById('okMsg').style.display='block';b.textContent='נשלח!';e.target.reset();},900);
-});
+if(new URLSearchParams(location.search).get('sent')==='1'){
+  document.getElementById('okMsg').style.display='block';
+}
 </script>
 </body>
 </html>
