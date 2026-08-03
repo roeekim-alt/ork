@@ -134,6 +134,8 @@ table.res-table td.num{direction:ltr;text-align:right;font-variant-numeric:tabul
 .fg textarea{resize:vertical;min-height:120px}
 .form-submit{background:var(--gold);color:var(--navy);border:none;padding:1.1rem 3rem;font-family:'Heebo',sans-serif;font-weight:700;font-size:1rem;letter-spacing:.08em;cursor:pointer;transition:.3s;clip-path:polygon(8px 0%,100% 0%,calc(100% - 8px) 100%,0% 100%);width:100%}
 .form-submit:hover{background:var(--gold-light);transform:translateY(-2px)}
+.whatsapp-submit{display:block;margin-top:.8rem;background:#25D366;color:#07160c;padding:1.05rem 3rem;font-family:'Heebo',sans-serif;font-weight:700;font-size:1rem;letter-spacing:.04em;text-align:center;text-decoration:none;transition:.3s;clip-path:polygon(8px 0%,100% 0%,calc(100% - 8px) 100%,0% 100%)}
+.whatsapp-submit:hover{background:#4be17e;transform:translateY(-2px)}
 .success-msg{display:none;background:rgba(95,174,127,.1);border:1px solid var(--green);color:var(--green);padding:1rem 1.5rem;text-align:center;font-size:.95rem}
 
 /* FOOTER */
@@ -354,23 +356,28 @@ footer{background:#060a14;padding:2.2rem 4rem;border-top:1px solid rgba(201,168,
     <h2 class="sec-title">בדיקת זכאות והיתכנות – ללא עלות</h2>
     <div class="divider"></div>
     <p class="sec-intro">השאירו פרטים ונחזור אליכם עם ניתוח ראשוני: האם המפעל עומד בתנאי הסף, מהו פוטנציאל המענק, והאם שווה להיכנס למסלול.</p>
-    <form class="contact-form" id="leadForm">
+    <form class="contact-form" id="leadForm" action="https://formsubmit.co/roeekim@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="ליד חדש – הוראת מנכ&quot;ל 4.80">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="https://roeekim-alt.github.io/ork/?sent=1#contact">
       <div class="form-row">
-        <div class="fg"><label for="lname">שם מלא *</label><input type="text" id="lname" required></div>
-        <div class="fg"><label for="lphone">טלפון *</label><input type="tel" id="lphone" required></div>
+        <div class="fg"><label for="lname">שם מלא *</label><input type="text" id="lname" name="שם מלא" required></div>
+        <div class="fg"><label for="lphone">טלפון *</label><input type="tel" id="lphone" name="טלפון" required></div>
       </div>
       <div class="form-row">
-        <div class="fg"><label for="lcompany">שם המפעל / החברה</label><input type="text" id="lcompany"></div>
-        <div class="fg"><label for="lemail">דואר אלקטרוני</label><input type="email" id="lemail"></div>
+        <div class="fg"><label for="lcompany">שם המפעל / החברה</label><input type="text" id="lcompany" name="חברה"></div>
+        <div class="fg"><label for="lemail">דואר אלקטרוני</label><input type="email" id="lemail" name="email"></div>
       </div>
       <div class="fg"><label for="lfuel">אילו דלקים המפעל צורך?</label>
-        <select id="lfuel">
+        <select id="lfuel" name="סוג דלק">
           <option value="">בחרו...</option>
           <option>גז טבעי</option><option>מזוט</option><option>גפ"מ</option><option>פחם / פטקוק</option><option>שילוב של כמה דלקים</option><option>לא בטוח</option>
         </select>
       </div>
-      <div class="fg"><label for="lmsg">ספרו לנו בקצרה על המפעל והתהליך</label><textarea id="lmsg" placeholder="תחום הפעילות, היקף צריכת דלקים משוער, האם קיימת או מתוכננת מערכת לכידת פחמן..."></textarea></div>
+      <div class="fg"><label for="lmsg">ספרו לנו בקצרה על המפעל והתהליך</label><textarea id="lmsg" name="פרטים" placeholder="תחום הפעילות, היקף צריכת דלקים משוער, האם קיימת או מתוכננת מערכת לכידת פחמן..."></textarea></div>
       <button type="submit" class="form-submit">שלחו פנייה לבדיקת זכאות ←</button>
+      <a class="whatsapp-submit" href="https://wa.me/972548061113?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%91%D7%93%D7%95%D7%A7%20%D7%96%D7%9B%D7%90%D7%95%D7%AA%20%D7%9C%D7%9E%D7%A1%D7%9C%D7%95%D7%9C%204.80" target="_blank" rel="noopener">שלחו הודעה ב‑WhatsApp</a>
       <div class="success-msg" id="leadSuccess">✓ הפנייה נשלחה! נחזור אליכם בהקדם עם ניתוח ראשוני.</div>
     </form>
   </div>
@@ -448,15 +455,10 @@ function recalc(){
 ['fuel','tons','treated','startYear','years','trade'].forEach(id=>document.getElementById(id).addEventListener('input',recalc));
 recalc();
 
-// ===== Lead form (mailto – להחליף ב-webhook בפרודקשן) =====
-document.getElementById('leadForm').addEventListener('submit',e=>{
-  e.preventDefault();
-  const g=id=>document.getElementById(id).value;
-  const bodyTxt=['פנייה חדשה – מסלול 4.80 לכידת פחמן','שם: '+g('lname'),'טלפון: '+g('lphone'),'חברה: '+g('lcompany'),'אימייל: '+g('lemail'),'דלקים: '+g('lfuel'),'פרטים: '+g('lmsg')].join('\n');
-  window.location.href='mailto:leads@ork.co.il?subject='+encodeURIComponent('ליד חדש – הוראת מנכ"ל 4.80')+'&body='+encodeURIComponent(bodyTxt);
+// הצגת אישור לאחר חזרה משליחת הטופס
+if(new URLSearchParams(window.location.search).get('sent')==='1'){
   document.getElementById('leadSuccess').style.display='block';
-  e.target.reset();
-});
+}
 </script>
 </body>
 </html>
