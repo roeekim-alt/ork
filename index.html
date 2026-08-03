@@ -3,569 +3,460 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>מסלול מהיר להארכת Runway | O.R.K יעוץ כלכלי ויזמות</title>
-<meta name="description" content="מענק של עד 15 מיליון ₪ להארכת אופק השרידות בשישה חודשים – רשות החדשנות. ליווי מלא בהכנת הבקשה והמסלול הפיננסי ע״י O.R.K.">
-<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700;900&family=Heebo:wght@300;400;500;700&display=swap" rel="stylesheet">
+<title>הוראת מנכ"ל 4.80 – מענקים ללכידת פחמן לתעשייה | O.R.K</title>
+<meta name="description" content="מסלול סיוע 4.80 – מענקים למפעלים הלוכדים ומטפלים בפחמן. ליווי מלא של O.R.K בהכנת הבקשה, המתודולוגיה והמסלול הפיננסי.">
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;600;700;900&family=Heebo:wght@300;400;500;700&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --navy:#0a0f1e; --deep:#0d1527; --deep2:#101b33;
-    --gold:#c9a84c; --gold-light:#e8c97a;
-    --slate:#8a9ab5; --white:#f4f0e8; --off:#d8d0be;
-    --green:#5fb98a; --red:#d47272;
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{background:var(--navy);color:var(--white);font-family:'Heebo',sans-serif;font-weight:300;overflow-x:hidden}
-  .ltr{direction:ltr;unicode-bidi:isolate}
-  .serif{font-family:'Frank Ruhl Libre',serif}
-  a{color:inherit}
+:root{
+  --navy:#0a0f1e; --deep:#0d1527; --gold:#c9a84c; --gold-light:#e8c97a;
+  --slate:#8a9ab5; --white:#f4f0e8; --off-white:#d8d0be; --green:#5fae7f;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--navy);color:var(--white);font-family:'Heebo',sans-serif;font-weight:300;overflow-x:hidden}
+.brand{direction:ltr;unicode-bidi:isolate;display:inline-block}
+h1,h2,h3,.serif{font-family:'Frank Ruhl Libre',serif}
 
-  /* NAV */
-  nav{position:fixed;inset-inline:0;top:0;z-index:900;display:flex;justify-content:space-between;align-items:center;
-      padding:1.2rem 4rem;background:rgba(10,15,30,.9);backdrop-filter:blur(12px);border-bottom:1px solid rgba(201,168,76,.15)}
-  .nav-logo{font-family:'Frank Ruhl Libre',serif;font-size:1.7rem;font-weight:700;color:var(--gold);letter-spacing:.3em;text-decoration:none}
-  .nav-links{display:flex;gap:2rem;list-style:none}
-  .nav-links a{color:var(--off);text-decoration:none;font-size:.88rem;letter-spacing:.06em;transition:color .3s}
-  .nav-links a:hover{color:var(--gold)}
-  .nav-cta{background:var(--gold);color:var(--navy)!important;padding:.55rem 1.4rem;font-weight:700;
-      clip-path:polygon(6px 0%,100% 0%,calc(100% - 6px) 100%,0% 100%)}
-  .nav-cta:hover{background:var(--gold-light);color:var(--navy)}
+/* NAV */
+nav{position:fixed;top:0;right:0;left:0;z-index:900;display:flex;justify-content:space-between;align-items:center;padding:1.2rem 4rem;background:rgba(10,15,30,.9);backdrop-filter:blur(12px);border-bottom:1px solid rgba(201,168,76,.15)}
+.nav-logo{font-family:'Frank Ruhl Libre',serif;font-size:1.7rem;font-weight:700;color:var(--gold);letter-spacing:.3em;text-decoration:none}
+.nav-links{display:flex;gap:2.2rem;list-style:none}
+.nav-links a{color:var(--off-white);text-decoration:none;font-size:.9rem;transition:color .3s}
+.nav-links a:hover{color:var(--gold)}
+.nav-cta{background:var(--gold);color:var(--navy);padding:.6rem 1.4rem;text-decoration:none;font-weight:700;font-size:.85rem;clip-path:polygon(6px 0%,100% 0%,calc(100% - 6px) 100%,0% 100%)}
 
-  /* DEADLINE STRIP */
-  .strip{margin-top:66px;background:linear-gradient(90deg,#8a6820,var(--gold) 40%,var(--gold-light));color:var(--navy);
-      text-align:center;padding:.6rem 1rem;font-weight:500;font-size:.95rem}
-  .strip b{font-weight:700}
+/* HERO */
+#hero{min-height:100vh;display:flex;align-items:center;position:relative;padding:8rem 4rem 4rem}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 60% 70% at 15% 40%,rgba(95,174,127,.06) 0%,transparent 70%),radial-gradient(ellipse 50% 60% at 85% 60%,rgba(201,168,76,.08) 0%,transparent 70%),linear-gradient(135deg,#0a0f1e 0%,#0d1a35 55%,#080c18 100%)}
+.hero-inner{position:relative;z-index:2;max-width:1100px;margin:0 auto;width:100%}
+@keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+.hero-badge{display:inline-block;border:1px solid rgba(201,168,76,.5);color:var(--gold);font-size:.8rem;letter-spacing:.25em;padding:.5rem 1.2rem;margin-bottom:1.6rem;animation:fadeUp 1s ease .1s both}
+#hero h1{font-size:clamp(2.4rem,5.5vw,4.4rem);font-weight:900;line-height:1.15;margin-bottom:1.4rem;animation:fadeUp 1s ease .3s both}
+#hero h1 span{color:var(--gold)}
+.hero-sub{font-size:1.1rem;color:var(--slate);line-height:2;max-width:640px;margin-bottom:2.6rem;animation:fadeUp 1s ease .5s both}
+.hero-cta{display:flex;gap:1.4rem;flex-wrap:wrap;animation:fadeUp 1s ease .7s both}
+.btn-primary{background:var(--gold);color:var(--navy);padding:1rem 2.6rem;text-decoration:none;font-weight:700;font-size:.95rem;letter-spacing:.05em;transition:.3s;clip-path:polygon(8px 0%,100% 0%,calc(100% - 8px) 100%,0% 100%)}
+.btn-primary:hover{background:var(--gold-light);transform:translateY(-2px)}
+.btn-secondary{border:1px solid rgba(201,168,76,.4);color:var(--gold);padding:1rem 2.6rem;text-decoration:none;font-size:.95rem;transition:.3s}
+.btn-secondary:hover{border-color:var(--gold);background:rgba(201,168,76,.06)}
+.hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin-top:4rem;animation:fadeUp 1s ease .9s both}
+.hstat{border:1px solid rgba(201,168,76,.18);padding:1.4rem 1.6rem;position:relative}
+.hstat::before{content:'';position:absolute;top:0;right:0;width:26px;height:26px;border-top:2px solid var(--gold);border-right:2px solid var(--gold)}
+.hstat b{font-family:'Frank Ruhl Libre',serif;font-size:1.9rem;color:var(--gold);font-weight:700;display:block;line-height:1.2}
+.hstat span{color:var(--slate);font-size:.83rem}
 
-  /* HERO */
-  #hero{min-height:88vh;display:flex;align-items:center;position:relative;padding:4rem 4rem 5rem;overflow:hidden}
-  .hero-bg{position:absolute;inset:0;background:
-      linear-gradient(90deg,rgba(6,10,20,.94) 0%,rgba(8,14,28,.82) 48%,rgba(8,14,28,.58) 100%),
-      url('ork-runway-background.jpg') center center/cover no-repeat}
-  .hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:4rem;align-items:center;width:100%;max-width:1200px;margin:0 auto}
-  @keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
-  .eyebrow{font-size:.78rem;letter-spacing:.38em;color:var(--gold);text-transform:uppercase;display:block;margin-bottom:1.2rem;animation:fadeUp .9s ease .1s both}
-  h1{font-family:'Frank Ruhl Libre',serif;font-size:clamp(2.5rem,4.8vw,4rem);font-weight:900;line-height:1.15;margin-bottom:1.3rem;animation:fadeUp .9s ease .25s both}
-  h1 span{color:var(--gold)}
-  .hero-sub{color:var(--slate);font-size:1.06rem;line-height:1.95;max-width:560px;margin-bottom:2.4rem;animation:fadeUp .9s ease .4s both}
-  .hero-cta{display:flex;gap:1.2rem;flex-wrap:wrap;animation:fadeUp .9s ease .55s both}
-  .btn{padding:1rem 2.4rem;text-decoration:none;font-size:.92rem;letter-spacing:.08em;transition:.3s}
-  .btn-primary{background:var(--gold);color:var(--navy);font-weight:700;clip-path:polygon(8px 0%,100% 0%,calc(100% - 8px) 100%,0% 100%)}
-  .btn-primary:hover{background:var(--gold-light);transform:translateY(-2px)}
-  .btn-secondary{border:1px solid rgba(201,168,76,.45);color:var(--gold)}
-  .btn-secondary:hover{background:rgba(201,168,76,.07);border-color:var(--gold)}
+/* SHARED */
+section{padding:5.5rem 4rem}
+.container{max-width:1100px;margin:0 auto}
+.eyebrow{font-size:.75rem;letter-spacing:.4em;color:var(--gold);text-transform:uppercase;margin-bottom:.9rem;display:block;text-align:center}
+.sec-title{font-size:clamp(1.8rem,3.6vw,2.7rem);font-weight:700;text-align:center;margin-bottom:.9rem}
+.divider{width:80px;height:2px;background:linear-gradient(90deg,var(--gold),transparent);margin:0 auto 2.8rem}
+.sec-intro{color:var(--slate);text-align:center;max-width:720px;margin:0 auto 3rem;line-height:1.95;font-size:1rem}
+.card{background:rgba(13,21,39,.65);border:1px solid rgba(201,168,76,.12);padding:2.2rem;transition:.35s}
+.card:hover{border-color:rgba(201,168,76,.32);transform:translateY(-3px)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
 
-  /* Runway gauge – signature */
-  .runway-card{border:1px solid rgba(201,168,76,.25);background:rgba(13,21,39,.75);padding:2.2rem;position:relative;animation:fadeUp .9s ease .5s both}
-  .runway-card::before{content:'';position:absolute;top:0;right:0;width:34px;height:34px;border-top:2px solid var(--gold);border-right:2px solid var(--gold)}
-  .runway-title{font-size:.78rem;letter-spacing:.25em;color:var(--gold);text-transform:uppercase;margin-bottom:1.4rem}
-  .track-bar{position:relative;height:52px;background:#060a14;border:1px solid rgba(201,168,76,.2);display:flex;overflow:hidden;margin-bottom:.7rem}
-  .seg-now{width:62%;background:repeating-linear-gradient(45deg,#1a2545 0 12px,#151e38 12px 24px);display:flex;align-items:center;justify-content:center;color:var(--slate);font-size:.82rem}
-  .seg-ext{width:38%;background:linear-gradient(90deg,#8a6820,var(--gold));display:flex;align-items:center;justify-content:center;color:var(--navy);font-weight:700;font-size:.85rem;position:relative;overflow:hidden}
-  .seg-ext::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.35),transparent);transform:translateX(-120%);animation:shine 3.2s ease 1.2s infinite}
-  @keyframes shine{to{transform:translateX(120%)}}
-  .track-legend{display:flex;justify-content:space-between;font-size:.78rem;color:var(--slate);margin-bottom:1.6rem}
-  .hero-stats{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
-  .hstat{border:1px solid rgba(201,168,76,.15);padding:.9rem 1rem}
-  .hstat b{display:block;font-family:'Frank Ruhl Libre',serif;font-size:1.5rem;color:var(--gold);font-weight:700}
-  .hstat span{font-size:.78rem;color:var(--slate)}
+/* WHAT */
+#what{background:var(--deep)}
+.mech-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:stretch}
+.mech-grid h3{color:var(--gold);font-size:1.35rem;margin-bottom:1rem}
+.mech-grid p{color:var(--slate);line-height:1.95;font-size:.95rem}
+.formula-box{background:rgba(10,15,30,.8);border:1px solid rgba(201,168,76,.3);padding:1.6rem;margin-top:1.4rem;text-align:center}
+.formula{direction:ltr;unicode-bidi:isolate;font-size:1.25rem;color:var(--gold-light);font-weight:500;letter-spacing:.04em}
+.formula-legend{margin-top:1.1rem;text-align:right;font-size:.85rem;color:var(--slate);line-height:1.9}
+.formula-legend b{color:var(--off-white);font-weight:500}
 
-  /* SHARED */
-  section{padding:5.5rem 4rem}
-  .wrap{max-width:1150px;margin:0 auto}
-  .sec-head{text-align:center;margin-bottom:3.2rem}
-  .sec-eyebrow{font-size:.74rem;letter-spacing:.38em;color:var(--gold);text-transform:uppercase;display:block;margin-bottom:.9rem}
-  h2{font-family:'Frank Ruhl Libre',serif;font-size:clamp(1.9rem,3.6vw,2.7rem);font-weight:700;margin-bottom:.8rem}
-  .divider{width:80px;height:2px;background:linear-gradient(90deg,var(--gold),transparent);margin:0 auto}
-  .lead{color:var(--slate);font-size:1.02rem;line-height:1.95;max-width:760px;margin:1.1rem auto 0}
-  .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
-  .reveal.visible{opacity:1;transform:translateY(0)}
+/* ELIGIBILITY */
+.elig-list{display:grid;gap:1rem;max-width:820px;margin:0 auto}
+.elig-item{display:flex;gap:1.1rem;align-items:flex-start;background:rgba(13,21,39,.55);border:1px solid rgba(201,168,76,.12);padding:1.3rem 1.5rem}
+.elig-check{color:var(--green);font-size:1.1rem;flex-shrink:0;margin-top:.1rem}
+.elig-item p{color:var(--off-white);font-size:.95rem;line-height:1.8}
+.elig-item p small{display:block;color:var(--slate);font-size:.85rem;margin-top:.25rem}
 
-  /* ABOUT TRACK */
-  #about-track{background:var(--deep)}
-  .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;margin-top:2.6rem}
-  .fact{border:1px solid rgba(201,168,76,.16);padding:1.6rem;position:relative;transition:border-color .3s}
-  .fact:hover{border-color:rgba(201,168,76,.45)}
-  .fact b{display:block;font-family:'Frank Ruhl Libre',serif;font-size:1.9rem;color:var(--gold);font-weight:700;margin-bottom:.3rem}
-  .fact span{color:var(--slate);font-size:.86rem;line-height:1.6;display:block}
+/* ACTIONS */
+#actions{background:var(--deep)}
+.act-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+.act-col h3{font-size:1.25rem;margin-bottom:1.3rem;padding-bottom:.7rem;border-bottom:1px solid rgba(201,168,76,.2)}
+.act-col.yes h3{color:var(--green)}
+.act-col.no h3{color:#c96a5a}
+.act-col ul{list-style:none;display:grid;gap:.8rem}
+.act-col li{color:var(--slate);font-size:.92rem;line-height:1.8;padding-right:1.4rem;position:relative}
+.act-col.yes li::before{content:'✓';color:var(--green);position:absolute;right:0}
+.act-col.no li::before{content:'✕';color:#c96a5a;position:absolute;right:0}
 
-  /* TRACK SELECTOR */
-  #tracks{background:var(--navy)}
-  .selector{max-width:640px;margin:0 auto 3rem;border:1px solid rgba(201,168,76,.25);padding:1.6rem 1.8rem;background:rgba(13,21,39,.6)}
-  .selector p{color:var(--off);font-size:.95rem;margin-bottom:1rem}
-  .selector .q{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1rem}
-  .chip{border:1px solid rgba(201,168,76,.4);color:var(--off);background:none;padding:.55rem 1.1rem;font-family:'Heebo';font-size:.86rem;cursor:pointer;transition:.25s}
-  .chip.on{background:var(--gold);color:var(--navy);font-weight:700;border-color:var(--gold)}
-  .verdict{display:none;border-right:3px solid var(--gold);padding:.8rem 1rem;background:rgba(201,168,76,.08);color:var(--gold-light);font-size:.95rem}
-  .verdict.show{display:block}
+/* CALCULATOR */
+#calc .card{padding:2.6rem}
+.calc-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:2.6rem}
+.calc-form{display:grid;gap:1.2rem;align-content:start}
+.calc-form label{font-size:.78rem;letter-spacing:.1em;color:var(--gold);text-transform:uppercase;display:block;margin-bottom:.4rem}
+.calc-form input,.calc-form select{background:rgba(10,15,30,.7);border:1px solid rgba(201,168,76,.25);color:var(--white);padding:.85rem 1rem;font-family:'Heebo',sans-serif;font-size:.95rem;outline:none;width:100%;direction:rtl}
+.calc-form input:focus,.calc-form select:focus{border-color:rgba(201,168,76,.6)}
+.calc-form select option{background:var(--deep)}
+.chk{display:flex;gap:.6rem;align-items:center;color:var(--slate);font-size:.88rem}
+.chk input{width:auto}
+.calc-note{font-size:.78rem;color:var(--slate);line-height:1.7}
+.calc-results{border-right:1px solid rgba(201,168,76,.2);padding-right:2.6rem}
+.res-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1.2rem}
+.res-head h3{color:var(--gold);font-size:1.2rem}
+.res-elig{font-size:.85rem}
+.res-elig.ok{color:var(--green)} .res-elig.bad{color:#c96a5a}
+table.res-table{width:100%;border-collapse:collapse;font-size:.9rem}
+table.res-table th{color:var(--gold);font-weight:500;text-align:right;padding:.55rem .4rem;border-bottom:1px solid rgba(201,168,76,.3);font-size:.82rem}
+table.res-table td{padding:.55rem .4rem;color:var(--off-white);border-bottom:1px solid rgba(201,168,76,.08)}
+table.res-table td.num{direction:ltr;text-align:right;font-variant-numeric:tabular-nums}
+.res-total{margin-top:1.3rem;background:rgba(201,168,76,.08);border:1px solid rgba(201,168,76,.35);padding:1.1rem 1.4rem;display:flex;justify-content:space-between;align-items:center}
+.res-total span{color:var(--off-white);font-size:.95rem}
+.res-total b{font-family:'Frank Ruhl Libre',serif;color:var(--gold);font-size:1.6rem;font-weight:700;direction:ltr;unicode-bidi:isolate}
+.res-cap{font-size:.8rem;color:var(--slate);margin-top:.9rem;line-height:1.7}
 
-  .tracks-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
-  .track-card{border:1px solid rgba(201,168,76,.16);background:rgba(13,21,39,.65);padding:2.4rem;position:relative;transition:.35s}
-  .track-card:hover{transform:translateY(-4px);border-color:rgba(201,168,76,.4)}
-  .track-card.hl{border-color:rgba(201,168,76,.45)}
-  .badge{position:absolute;top:-13px;right:2rem;background:var(--gold);color:var(--navy);font-size:.72rem;font-weight:700;letter-spacing:.12em;padding:.3rem .9rem}
-  .track-card h3{font-family:'Frank Ruhl Libre',serif;font-size:1.55rem;color:var(--white);margin-bottom:.4rem}
-  .track-card .en{color:var(--gold);font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;display:block;margin-bottom:1.4rem}
-  .kv{display:flex;justify-content:space-between;gap:1rem;padding:.75rem 0;border-bottom:1px solid rgba(201,168,76,.1);font-size:.92rem}
-  .kv:last-of-type{border-bottom:none}
-  .kv .k{color:var(--slate)}
-  .kv .v{color:var(--white);font-weight:500;text-align:left}
-  .kv .v.gold{color:var(--gold);font-weight:700}
-  .note{margin-top:1.2rem;font-size:.84rem;color:var(--slate);line-height:1.75;border-right:2px solid rgba(201,168,76,.4);padding-right:.9rem}
+/* PROCESS */
+#process{background:var(--deep)}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:1.4rem;counter-reset:step}
+.step{background:rgba(10,15,30,.6);border:1px solid rgba(201,168,76,.14);padding:1.6rem 1.3rem;position:relative;counter-increment:step}
+.step::before{content:counter(step);position:absolute;top:-16px;right:1.2rem;background:var(--gold);color:var(--navy);width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.95rem}
+.step h4{color:var(--white);font-size:.98rem;font-weight:500;margin:.6rem 0 .5rem;font-family:'Heebo',sans-serif}
+.step p{color:var(--slate);font-size:.82rem;line-height:1.75}
 
-  /* COMPARISON TABLE */
-  .cmp-wrap{overflow-x:auto;margin-top:3rem}
-  table.cmp{width:100%;border-collapse:collapse;font-size:.92rem;min-width:680px}
-  table.cmp th,table.cmp td{padding:.85rem 1rem;border:1px solid rgba(201,168,76,.15);text-align:right}
-  table.cmp thead th{background:rgba(201,168,76,.12);color:var(--gold);font-family:'Frank Ruhl Libre',serif;font-size:1rem}
-  table.cmp td:first-child{color:var(--slate);width:34%}
-  table.cmp tr:nth-child(even) td{background:rgba(13,21,39,.5)}
+/* WHY ORK */
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+.why-grid .card h3{color:var(--gold);font-size:1.2rem;margin-bottom:.9rem}
+.why-grid .card p{color:var(--slate);font-size:.92rem;line-height:1.9}
 
-  /* CONDITIONS */
-  #conditions{background:var(--deep)}
-  .cond-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem}
-  .cond{display:flex;gap:.9rem;align-items:flex-start;border:1px solid rgba(201,168,76,.12);padding:1.1rem 1.2rem;background:rgba(10,15,30,.5);font-size:.92rem;color:var(--off);line-height:1.75}
-  .cond .tick{color:var(--gold);font-weight:700;flex-shrink:0;margin-top:.1rem}
-  .cond-note{margin-top:2rem;text-align:center;color:var(--slate);font-size:.9rem;line-height:1.8}
-  .cond-note b{color:var(--gold-light);font-weight:500}
+/* FORM */
+#contact{background:var(--deep)}
+.contact-form{display:grid;gap:1.4rem;max-width:720px;margin:0 auto}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.fg label{font-size:.78rem;letter-spacing:.1em;color:var(--gold);text-transform:uppercase;display:block;margin-bottom:.45rem}
+.fg input,.fg select,.fg textarea{background:rgba(10,15,30,.7);border:1px solid rgba(201,168,76,.2);color:var(--white);padding:.95rem 1.1rem;font-family:'Heebo',sans-serif;font-size:.95rem;outline:none;width:100%;direction:rtl}
+.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:rgba(201,168,76,.6)}
+.fg select option{background:var(--deep)}
+.fg textarea{resize:vertical;min-height:120px}
+.form-submit{background:var(--gold);color:var(--navy);border:none;padding:1.1rem 3rem;font-family:'Heebo',sans-serif;font-weight:700;font-size:1rem;letter-spacing:.08em;cursor:pointer;transition:.3s;clip-path:polygon(8px 0%,100% 0%,calc(100% - 8px) 100%,0% 100%);width:100%}
+.form-submit:hover{background:var(--gold-light);transform:translateY(-2px)}
+.success-msg{display:none;background:rgba(95,174,127,.1);border:1px solid var(--green);color:var(--green);padding:1rem 1.5rem;text-align:center;font-size:.95rem}
 
-  /* PROCESS */
-  #process{background:var(--navy)}
-  .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:1.2rem;margin-top:1rem}
-  .step{border:1px solid rgba(201,168,76,.15);padding:1.6rem 1.2rem;position:relative;transition:.3s}
-  .step:hover{border-color:rgba(201,168,76,.4)}
-  .step .num{font-family:'Frank Ruhl Libre',serif;font-size:2rem;color:rgba(201,168,76,.5);font-weight:900;display:block;margin-bottom:.6rem}
-  .step h4{font-size:1rem;color:var(--white);font-weight:500;margin-bottom:.5rem}
-  .step p{font-size:.82rem;color:var(--slate);line-height:1.7}
-  .timeline-note{margin-top:2.4rem;text-align:center;color:var(--off);font-size:.95rem}
-  .timeline-note b{color:var(--gold)}
+/* FOOTER */
+footer{background:#060a14;padding:2.2rem 4rem;border-top:1px solid rgba(201,168,76,.1)}
+.foot-inner{max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:1.5rem;flex-wrap:wrap}
+.footer-logo{font-family:'Frank Ruhl Libre',serif;font-size:1.4rem;color:var(--gold);letter-spacing:.3em}
+.foot-copy{color:var(--slate);font-size:.8rem}
+.disclaimer{max-width:1100px;margin:1.6rem auto 0;color:#5a688a;font-size:.75rem;line-height:1.8;border-top:1px solid rgba(201,168,76,.08);padding-top:1.2rem}
 
-  /* CRITERIA */
-  #criteria{background:var(--deep)}
-  .crit-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem}
-  .crit{border:1px solid rgba(201,168,76,.15);padding:1.8rem 1.4rem;background:rgba(10,15,30,.45)}
-  .crit .ico{font-size:1.6rem;display:block;margin-bottom:.8rem}
-  .crit h4{font-family:'Frank Ruhl Libre',serif;font-size:1.15rem;color:var(--gold-light);margin-bottom:.6rem}
-  .crit p{font-size:.86rem;color:var(--slate);line-height:1.75}
-
-  /* CONTACT */
-  #contact{background:var(--navy)}
-  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:start}
-  .why h3{font-family:'Frank Ruhl Libre',serif;font-size:1.6rem;margin-bottom:1.2rem;color:var(--white)}
-  .why ul{list-style:none;display:flex;flex-direction:column;gap:1rem}
-  .why li{display:flex;gap:.8rem;color:var(--off);font-size:.95rem;line-height:1.8}
-  .why li::before{content:'◆';color:var(--gold);font-size:.7rem;margin-top:.45rem}
-  form{display:flex;flex-direction:column;gap:1.1rem}
-  .frow{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem}
-  label{font-size:.76rem;letter-spacing:.1em;color:var(--gold);text-transform:uppercase;display:block;margin-bottom:.4rem}
-  input,select,textarea{width:100%;background:rgba(13,21,39,.8);border:1px solid rgba(201,168,76,.22);color:var(--white);
-      padding:.9rem 1.1rem;font-family:'Heebo';font-size:.94rem;outline:none;transition:border-color .3s;direction:rtl}
-  input:focus,select:focus,textarea:focus{border-color:rgba(201,168,76,.6)}
-  textarea{min-height:110px;resize:vertical}
-  select option{background:var(--deep)}
-  .submit{background:var(--gold);color:var(--navy);border:none;padding:1.05rem;font-family:'Heebo';font-weight:700;font-size:1rem;
-      letter-spacing:.08em;cursor:pointer;transition:.3s;clip-path:polygon(8px 0%,100% 0%,calc(100% - 8px) 100%,0% 100%)}
-  .submit:hover{background:var(--gold-light);transform:translateY(-2px)}
-  .whatsapp{display:block;text-align:center;background:#25D366;color:#07150d;padding:1rem;text-decoration:none;font-weight:700;transition:.3s}
-  .whatsapp:hover{background:#4ee07f;transform:translateY(-2px)}
-  .success{display:none;border:1px solid var(--gold);background:rgba(201,168,76,.1);color:var(--gold);padding:.9rem 1.2rem;text-align:center;font-size:.92rem}
-  .form-privacy{font-size:.76rem;color:var(--slate);line-height:1.7}
-  .form-privacy a,.legal-links a{color:var(--gold-light)}
-  .legal-links{display:flex;gap:1.2rem;flex-wrap:wrap;margin-bottom:1rem;font-size:.82rem}
-  .legal{max-width:850px;border:none;background:var(--deep);color:var(--off);padding:2rem;line-height:1.8}
-  .legal::backdrop{background:rgba(0,0,0,.72)}
-  .legal h2,.legal h3{color:var(--gold-light);margin:1rem 0 .4rem}
-  .legal h2{margin-top:0}.legal p,.legal li{font-size:.9rem}.legal ul{padding-right:1.2rem}
-  .close-dialog{float:left;background:var(--gold);color:var(--navy);border:0;padding:.55rem 1rem;cursor:pointer;font-weight:700}
-  .access-btn{position:fixed;left:18px;bottom:18px;z-index:1100;width:54px;height:54px;border-radius:50%;border:2px solid #fff;background:#1657b8;color:#fff;font-size:1.7rem;cursor:pointer;box-shadow:0 4px 18px rgba(0,0,0,.35)}
-  .access-panel{position:fixed;left:18px;bottom:82px;z-index:1099;width:240px;background:#fff;color:#101522;padding:1rem;box-shadow:0 6px 24px rgba(0,0,0,.4);display:none}
-  .access-panel.open{display:block}.access-panel h3{font-size:1rem;margin-bottom:.7rem}
-  .access-panel button{width:100%;margin:.25rem 0;padding:.55rem;background:#123d7a;color:#fff;border:0;cursor:pointer;font-family:inherit}
-  body.a11y-large{font-size:120%}body.a11y-links a{text-decoration:underline!important;text-decoration-thickness:2px!important}
-  body.a11y-contrast{filter:contrast(1.35)}
-  .cookie-banner{position:fixed;right:1rem;left:1rem;bottom:1rem;z-index:1050;max-width:720px;margin:auto;background:#fff;color:#111;padding:1rem 1.2rem;box-shadow:0 5px 25px rgba(0,0,0,.45);display:none;line-height:1.6}
-  .cookie-banner.show{display:block}.cookie-actions{display:flex;gap:.7rem;margin-top:.7rem;flex-wrap:wrap}
-  .cookie-actions button{padding:.55rem 1rem;border:1px solid #123d7a;cursor:pointer}.cookie-accept{background:#123d7a;color:#fff}.cookie-reject{background:#fff;color:#123d7a}
-
-  /* FOOTER */
-  footer{background:#060a14;padding:2.2rem 4rem;border-top:1px solid rgba(201,168,76,.1)}
-  .foot-top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;margin-bottom:1.2rem}
-  .foot-logo{font-family:'Frank Ruhl Libre',serif;font-size:1.35rem;color:var(--gold);letter-spacing:.3em}
-  .foot-copy{color:var(--slate);font-size:.8rem}
-  .disclaimer{color:#5a6a86;font-size:.76rem;line-height:1.8;max-width:900px}
-
-  @media (max-width:960px){
-    .hero-inner{grid-template-columns:1fr}
-    .facts,.crit-grid{grid-template-columns:1fr 1fr}
-    .steps{grid-template-columns:1fr 1fr}
-  }
-  @media (max-width:768px){
-    nav{padding:1rem 1.3rem}
-    .nav-links{display:none}
-    section{padding:3.6rem 1.3rem}
-    #hero{padding:3rem 1.3rem 4rem}
-    .tracks-grid,.cond-grid,.contact-grid,.frow{grid-template-columns:1fr}
-    .facts,.crit-grid,.steps{grid-template-columns:1fr}
-    footer{padding:1.6rem 1.3rem}
-  }
-  @media (prefers-reduced-motion:reduce){
-    *{animation:none!important;transition:none!important}
-    .reveal{opacity:1;transform:none}
-  }
+@media (max-width:900px){
+  nav{padding:1rem 1.4rem}
+  .nav-links{display:none}
+  section,#hero{padding-right:1.4rem;padding-left:1.4rem}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .mech-grid,.act-grid,.calc-grid,.why-grid{grid-template-columns:1fr}
+  .calc-results{border-right:none;padding-right:0;border-top:1px solid rgba(201,168,76,.2);padding-top:2rem}
+  .steps{grid-template-columns:1fr;gap:2rem}
+  .form-row{grid-template-columns:1fr}
+}
 </style>
 </head>
 <body>
 
 <nav>
-  <a href="#hero" class="nav-logo"><span class="ltr">O.R.K</span></a>
+  <a href="#hero" class="nav-logo"><span class="brand">O.R.K</span></a>
   <ul class="nav-links">
-    <li><a href="#about-track">על המסלול</a></li>
-    <li><a href="#tracks">שני המסלולים</a></li>
-    <li><a href="#conditions">תנאי סף</a></li>
-    <li><a href="#process">התהליך איתנו</a></li>
-    <li><a href="#contact" class="nav-cta">בדיקת זכאות חינם</a></li>
+    <li><a href="#what">מהות המסלול</a></li>
+    <li><a href="#eligibility">תנאי סף</a></li>
+    <li><a href="#calc">מחשבון מענק</a></li>
+    <li><a href="#process">התהליך</a></li>
   </ul>
+  <a href="#contact" class="nav-cta">בדיקת זכאות חינם</a>
 </nav>
-
-<div class="strip">⏱ חלון ההגשה: <b>29.07.2026 – 19.11.2026 בשעה 12:00</b> · ועדת מחקר מתכנסת מדי שבוע · תשובה תוך <b>20–30 ימי עסקים</b></div>
 
 <!-- HERO -->
 <section id="hero">
   <div class="hero-bg"></div>
   <div class="hero-inner">
-    <div>
-      <span class="eyebrow">רשות החדשנות · מסלול הטבה מס׳ 1 – קרן המו״פ</span>
-      <h1>מסלול הארכת <span>Runway</span><br>ברשות החדשנות</h1>
-      <p class="hero-sub">
-        מסלול המענקים המהיר מעניק לחברות טכנולוגיה עם אופק שרידות של עד 12 חודשים
-        מענק של עד <strong style="color:var(--gold)">15 מיליון ₪</strong> (או עד 2 מיליון ₪ לחברות מתחילות),
-        בהליך בקשה מואץ ותשובה מהירה. O.R.K בונה עבורכם את המסלול הפיננסי המלא של הבקשה:
-        חישוב Runway, פילוח הוצאות, תקציב והמסמכים – עד לאישור הוועדה.
-      </p>
-      <div class="hero-cta">
-        <a href="#contact" class="btn btn-primary">בדקו זכאות ללא עלות ←</a>
-        <a href="#tracks" class="btn btn-secondary">איזה מסלול מתאים לי?</a>
-      </div>
-    </div>
-
-    <div class="runway-card">
-      <div class="runway-title">אופק השרידות שלכם</div>
-      <div class="track-bar" role="img" aria-label="המחשה: אופק שרידות נוכחי בתוספת הארכה של שישה חודשים">
-        <div class="seg-now">Runway נוכחי · עד 12 ח׳</div>
-        <div class="seg-ext">‎+6 חודשים</div>
-      </div>
-      <div class="track-legend"><span>היום</span><span>עם המענק</span></div>
-      <div class="hero-stats">
-        <div class="hstat"><b>33% / 50%</b><span>שיעור מענק מההוצאות הצפויות בתקופת ההארכה</span></div>
-        <div class="hstat"><b>עד 35%</b><span>מקדמה מהמענק המאושר</span></div>
-        <div class="hstat"><b>עד 15M ₪</b><span>תקרה – חברות צמיחה מוקדמת</span></div>
-        <div class="hstat"><b>עד 2M ₪</b><span>תקרה – חברות מתחילות</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ABOUT -->
-<section id="about-track">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="sec-eyebrow">למה עכשיו</span>
-      <h2>מענה ממשלתי לתיסוף השקל</h2>
-      <div class="divider"></div>
-      <p class="lead">
-        התחזקות השקל מול הדולר פוגעת פעמיים בחברות שמגייסות הון במטבע זר: היא מקצרת את אופק הפעילות
-        ומגדילה את היקף הגיוס הבא. המסלול המהיר נועד למנוע צמצום פעילות, פיטורים או גיוס מוקדם מהמתוכנן –
-        באמצעות מענק שמגשר על הפער המימוני ומאריך את אופק השרידות בשישה חודשים.
-      </p>
-    </div>
-    <div class="facts reveal">
-      <div class="fact"><b>6 חודשים</b><span>הארכת Runway מעבר לאופק הנוכחי, לפי קצב ההוצאות החודשי הצפוי</span></div>
-      <div class="fact"><b>הליך מואץ</b><span>מנגנון בדיקה וקבלת החלטות מהיר – ועדה מדי שבוע, תשובה תוך 20–30 ימי עסקים</span></div>
-      <div class="fact"><b>כל המו״פ</b><span>חברות שצברו נכסים יכולות לבקש מענק עבור כלל פעילות המו״פ בבקשה אחת</span></div>
-      <div class="fact"><b>תו איכות</b><span>אישור הרשות לאחר בדיקה מקצועית מקל על גיוס משקיעים בהמשך הדרך</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- TRACKS -->
-<section id="tracks">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="sec-eyebrow">שימו לב – שני מסלולי משנה</span>
-      <h2>איזה מסלול מתאים לחברה שלכם?</h2>
-      <div class="divider"></div>
-      <p class="lead">ההבחנה בין המסלולים נקבעת לפי ותק ההתאגדות והיקף ההוצאות – והיא משנה את תקרת המענק ואת דרישת המימון המשלים.</p>
-    </div>
-
-    <div class="selector reveal" id="selector">
-      <p><strong style="color:var(--gold-light)">בדיקה מהירה:</strong> מתי התאגדה החברה, ומה היקף ההוצאות הצפוי בתקופת הארכת ה־Runway?</p>
-      <div class="q" data-q="age">
-        <button class="chip" data-v="young">התאגדנו לפני 3 שנים או פחות</button>
-        <button class="chip" data-v="old">התאגדנו לפני יותר מ־3 שנים (עד 15)</button>
-      </div>
-      <div class="q" data-q="spend">
-        <button class="chip" data-v="low">הוצאות צפויות בהארכה עד 4M ₪</button>
-        <button class="chip" data-v="high">הוצאות צפויות בהארכה מעל 4M ₪</button>
-      </div>
-      <div class="verdict" id="verdict"></div>
-    </div>
-
-    <div class="tracks-grid">
-      <div class="track-card reveal" id="card-start">
-        <span class="badge">חברות מתחילות</span>
-        <h3>מסלול חברות מתחילות</h3>
-        <span class="en">Early Stage · Fast Track</span>
-        <div class="kv"><span class="k">ותק התאגדות</span><span class="v">עד 3 שנים</span></div>
-        <div class="kv"><span class="k">הוצאות החברה בשנה שקדמה</span><span class="v">1.5 – 4 מיליון ₪</span></div>
-        <div class="kv"><span class="k">הוצאות צפויות בתקופת ההארכה</span><span class="v">עד 4 מיליון ₪</span></div>
-        <div class="kv"><span class="k">שיעור המענק</span><span class="v gold">33% או 50%</span></div>
-        <div class="kv"><span class="k">תקרת מענק</span><span class="v gold">2 מיליון ₪</span></div>
-        <div class="kv"><span class="k">מקדמה</span><span class="v">עד 35% מהמענק</span></div>
-        <div class="note">
-          נדרש <strong>מימון משלים</strong> שישלים את הארכת אופק השרידות לשישה חודשים מלאים.
-          מימון שהיה ודאי לחברה לפני חודש הגשת הבקשה – לא יוכר כמימון משלים.
-        </div>
-      </div>
-
-      <div class="track-card hl reveal" id="card-growth">
-        <span class="badge">צמיחה מוקדמת</span>
-        <h3>מסלול Early Growth</h3>
-        <span class="en">Early Growth · Fast Track</span>
-        <div class="kv"><span class="k">ותק התאגדות</span><span class="v">עד 15 שנים</span></div>
-        <div class="kv"><span class="k">הוצאות החברה בשנה שקדמה</span><span class="v">1.5 – 100 מיליון ₪</span></div>
-        <div class="kv"><span class="k">הוצאות צפויות בתקופת ההארכה</span><span class="v">ללא מגבלה ייעודית</span></div>
-        <div class="kv"><span class="k">שיעור המענק</span><span class="v gold">33% או 50%</span></div>
-        <div class="kv"><span class="k">תקרת מענק</span><span class="v gold">15 מיליון ₪</span></div>
-        <div class="kv"><span class="k">מקדמה</span><span class="v">עד 35% מהמענק</span></div>
-        <div class="note">
-          המענק מחושב כשיעור מההוצאות הצפויות בתקופת הארכת אופק השרידות –
-          שווה־ערך לחודשיים או שלושה חודשי פעילות, לפי החלטת ועדת המחקר.
-        </div>
-      </div>
-    </div>
-
-    <div class="cmp-wrap reveal">
-      <table class="cmp">
-        <thead><tr><th>פרמטר</th><th>חברות מתחילות</th><th>חברות צמיחה מוקדמת (Early Growth)</th></tr></thead>
-        <tbody>
-          <tr><td>ותק מהתאגדות ועד הגשה</td><td>עד 3 שנים</td><td>עד 15 שנים</td></tr>
-          <tr><td>סך הוצאות החברה בשנה הקודמת</td><td>מעל 1.5M ₪ ועד 4M ₪</td><td>מעל 1.5M ₪ ועד 100M ₪</td></tr>
-          <tr><td>Runway נוכחי</td><td colspan="2" style="text-align:center">עד 12 חודשים מתחילת חודש ההגשה</td></tr>
-          <tr><td>היקף ההארכה המבוקשת</td><td colspan="2" style="text-align:center">6 חודשים מעבר לאופק הנוכחי, לפי קצב ההוצאות החודשי הצפוי</td></tr>
-          <tr><td>תקרת מענק</td><td>2 מיליון ₪</td><td>15 מיליון ₪</td></tr>
-          <tr><td>מימון משלים</td><td>נדרש – להשלמת 6 חודשי הארכה</td><td>לפי החלטת הוועדה ותנאי ההפעלה</td></tr>
-          <tr><td>מו״פ מסך ההוצאות (שנה קודמת)</td><td colspan="2" style="text-align:center">לפחות 40%</td></tr>
-          <tr><td>הוצאות בישראל (שנה קודמת)</td><td colspan="2" style="text-align:center">לפחות 50%</td></tr>
-          <tr><td>גיוס / הכנסות מט״ח</td><td colspan="2" style="text-align:center">גיוס השקעה ב־3 השנים האחרונות, או הכנסות שמעל 50% מהן במט״ח</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-</section>
-
-<!-- CONDITIONS -->
-<section id="conditions">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="sec-eyebrow">לפני שמגישים</span>
-      <h2>תנאי הסף המרכזיים</h2>
-      <div class="divider"></div>
-      <p class="lead">התנאים מצטברים וחלים מרגע ההגשה ולאורך כל תקופת הביצוע. חוסר בנתון הנדרש לבחינת תנאי סף מהווה פגם מהותי – והבקשה לא תיקלט.</p>
-    </div>
-    <div class="cond-grid reveal">
-      <div class="cond"><span class="tick">✓</span><span>תאגיד תעשייתי ישראלי המגיש בקשה לתמיכה במחקר ופיתוח.</span></div>
-      <div class="cond"><span class="tick">✓</span><span>אופק שרידות (Runway) שאינו עולה על 12 חודשים, מחושב לפי נהלי המסלול.</span></div>
-      <div class="cond"><span class="tick">✓</span><span>הוצאות החברה בשנה שקדמה להגשה עלו על הכנסותיה (כולל תאגידים קשורים שפעילותם קידום פעילות המבקש).</span></div>
-      <div class="cond"><span class="tick">✓</span><span>לפחות 50% מהוצאות החברה הוצאו בישראל, ולפחות 40% מהן הן הוצאות מו״פ.</span></div>
-      <div class="cond"><span class="tick">✓</span><span>גיוס השקעה ב־3 השנים האחרונות – או לחלופין הכנסות שלמעלה מ־50% מהן במטבע זר.</span></div>
-      <div class="cond"><span class="tick">✓</span><span>המו״פ יתבצע בישראל, בידי תושבי ישראל (חריגים – באישור מנומק של ועדת המחקר בלבד).</span></div>
-      <div class="cond"><span class="tick">✓</span><span>המבקש הוא הבעלים של הידע והקניין הרוחני הנובעים מהתוכנית, מרגע היווצרם.</span></div>
-      <div class="cond"><span class="tick">✓</span><span>אין תיק פעיל במסלולי חממות / פרה־סיד / סיד, ואין בקשה מקבילה לתוכנית זהה במסלול אחר של הרשות.</span></div>
-      <div class="cond"><span class="tick">✓</span><span>ללא חשבונות מוגבלים, כינוס נכסים, הקפאת הליכים או פירוק; עמידה בתקנות שכר מינימום.</span></div>
-      <div class="cond"><span class="tick">✓</span><span>פעילות מתועדת של 12 חודשים לפחות טרם ההגשה: רישום ברשויות המס, ניהול ספרים ותשלומי שכר.</span></div>
-    </div>
-    <p class="cond-note reveal">
-      זו תמצית בלבד. הרשימה המלאה, אופן החישוב של ה־Runway ופילוחי ההוצאות –
-      <b>במדריך היועץ המקצועי של O.R.K</b> ובנהלי המסלול (מסלול הטבה מס׳ 1 ונוהל 200-08).
+    <span class="hero-badge">הוראת מנכ"ל 4.80 | הרשות להשקעות – משרד הכלכלה והתעשייה</span>
+    <h1>מס הפחמן עולה משנה לשנה.<br><span>מפעל שלוכד פחמן – מקבל אותו בחזרה.</span></h1>
+    <p class="hero-sub">
+      מסלול סיוע 4.80 מעניק למפעלים צורכי דלקים מענק שנתי בגובה הפחמן שנלכד וטופל בפועל – עד לתקרת מס הבלו התוספתי ששולם.
+      <span class="brand">O.R.K</span> מלווה את המפעל מקצה לקצה: בניית המסלול הפיננסי, תכנית הפרויקט, מתודולוגיית הכימות והגשת הבקשה.
     </p>
+    <div class="hero-cta">
+      <a href="#contact" class="btn-primary">רוצים לבדוק זכאות? דברו איתנו</a>
+      <a href="#calc" class="btn-secondary">מחשבון מענק ←</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hstat"><b>עד 5 שנים</b><span>תקופת סיוע, עד סוף 2030</span></div>
+      <div class="hstat"><b>₪ לכל טון</b><span>מענק לפי היקף הפחמן שטופל</span></div>
+      <div class="hstat"><b>+2%</b><span>תוספת לחשופים לתחרות בינ"ל</span></div>
+      <div class="hstat"><b>90 יום</b><span>תשלום המענק ממועד הדיווח</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT -->
+<section id="what">
+  <div class="container">
+    <span class="eyebrow">מהות המסלול</span>
+    <h2 class="sec-title">איך עובד מנגנון המענק?</h2>
+    <div class="divider"></div>
+    <p class="sec-intro">
+      החל מ־2025, מוטל בישראל מס פחמן תוספתי על דלקים (מזוט, גפ"מ, פחם, פטקוק וגז טבעי) במסגרת החלטת ממשלה 1261 – והוא מתייקר מדי שנה עד 2030. מסלול 4.80 נועד למנוע מיסוי על פחמן שכלל לא נפלט: מפעל שלוכד פחמן דו־חמצני ומטפל בו (אחסון קבוע או שימוש חוזר) מקבל מענק שנתי המשקף את ההפחתה בפועל.
+    </p>
+    <div class="mech-grid">
+      <div class="card reveal">
+        <h3>נוסחת המענק</h3>
+        <p>המענק השנתי מחושב לפי היקף הפחמן לפיצוי (הפחמן שטופל בניכוי דליפות) כפול שיעור מס הפחמן התוספתי על גז טבעי באותה שנה:</p>
+        <div class="formula-box">
+          <div class="formula">CR<sub>Y</sub> = CC<sub>Y</sub> × CP<sub>Y</sub> / EF<sub>NG</sub></div>
+          <div class="formula-legend">
+            <b>CC</b> – היקף הפחמן לפיצוי (טון tCO2e) בשנה נתונה<br>
+            <b>CP</b> – מס הפחמן התוספתי לגז טבעי באותה שנה (₪ לטון גז)<br>
+            <b>EF</b> – מקדם פליטה לגז טבעי: 2.78 tCO2e לטון
+          </div>
+        </div>
+      </div>
+      <div class="card reveal">
+        <h3>שלוש נקודות קריטיות</h3>
+        <p style="margin-bottom:1rem;"><strong style="color:var(--off-white);font-weight:500;">תקרה:</strong> המענק בשנה נתונה לא יעלה על מס הבלו התוספתי שהמפעל שילם בפועל באותה שנה. לכן בניית המסלול הפיננסי חייבת לצלב את תחזית הלכידה מול תחזית תשלומי הבלו.</p>
+        <p style="margin-bottom:1rem;"><strong style="color:var(--off-white);font-weight:500;">תחרות:</strong> הבחירה בין הבקשות היא הקצאה תחרותית – הבקשות מדורגות לפי היקף הפחמן שיטופל לאורך כל תקופת הסיוע. ככל שההיקף גדול יותר, הדירוג גבוה יותר.</p>
+        <p><strong style="color:var(--off-white);font-weight:500;">מדידה, לא הערכה:</strong> הכימות חייב להתבסס על מדידה ישירה לפי מתודולוגיה בינלאומית מוכרת שנקבעת מראש בבקשה – ולא ניתן לשנותה לאחר האישור.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ELIGIBILITY -->
+<section id="eligibility">
+  <div class="container">
+    <span class="eyebrow">למי זה מיועד</span>
+    <h2 class="sec-title">תנאי הסף להגשת בקשה</h2>
+    <div class="divider"></div>
+    <div class="elig-list">
+      <div class="elig-item reveal"><span class="elig-check">✓</span><p>תאגיד רשום בישראל או עוסק מורשה, לרבות מפעל המייצר חשמל, המנהל הנהלת חשבונות נפרדת ועצמאית.</p></div>
+      <div class="elig-item reveal"><span class="elig-check">✓</span><p>צריכת דלקים מינימלית: תכולת אנרגיה של לפחות <span class="brand">3,489 MMBTU</span> בשנה שקדמה להגשת הבקשה.<small>לדוגמה: כ־60 טון גז טבעי, כ־67.5 טון גפ"מ או כ־75 טון מזוט בשנה – ורוב המפעלים התעשייתיים חוצים סף זה בקלות.</small></p></div>
+      <div class="elig-item reveal"><span class="elig-check">✓</span><p>המפעל פעיל ועושה שימוש בדלק החייב במס פחמן: מזוט, גפ"מ, פחם, פטקוק, גז טבעי או גז טבעי דחוס – למטרות חום.<small>סולר אינו נכלל – אין עליו מס פחמן.</small></p></div>
+      <div class="elig-item reveal"><span class="elig-check">✓</span><p>המפעל אינו פטור ממס בלו על דלק. בעל פטור חלקי יכול להגיש רק בגין הצריכה שמעבר לפטור.</p></div>
+      <div class="elig-item reveal"><span class="elig-check">✓</span><p>אין חשבון מוגבל, אין הליכי כינוס או פירוק, ואין סיוע ממשלתי אחר בגין אותן השקעות.<small>חריג: ניתן לשלב עם הוראת מנכ"ל 4.79 – מסלול ההסתגלות למס הפחמן.</small></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ACTIONS -->
+<section id="actions">
+  <div class="container">
+    <span class="eyebrow">מה מזכה במענק</span>
+    <h2 class="sec-title">פעולות מזכות מול פעולות שאינן מוכרות</h2>
+    <div class="divider"></div>
+    <div class="act-grid">
+      <div class="act-col yes card reveal">
+        <h3>מזכה במענק</h3>
+        <ul>
+          <li>לכידת פחמן מדלק לפני בעירה (Pre-Combustion) והעברתו לטיפול</li>
+          <li>לכידת פחמן לאחר שריפת הדלק (Post-Combustion) והעברתו לטיפול</li>
+          <li>לכידה באתר אחד וטיפול באתר אחר – כאשר המגיש הוא משלם מס הפחמן על הדלקים</li>
+          <li>טיפול = אחסון קבוע (מאגר גיאולוגי / קיבוע במוצרים ל־100 שנה לפחות) או שימוש חוזר בפד"ח כחומר גלם</li>
+        </ul>
+      </div>
+      <div class="act-col no card reveal">
+        <h3>לא יוכר</h3>
+        <ul>
+          <li>לכידת פחמן מהאטמוספירה (DAC), השמדת גזי קירור או לכידת מתאן ממקורות שאינם דלקים חייבי מס</li>
+          <li>רכישת קרדיטים והפחתות בשווקי סחר פחמן</li>
+          <li>לכידה ללא טיפול, או טיפול ללא לכידה</li>
+          <li>פעולות שאינן ניתנות לכימות במדידה ישירה לפי המתודולוגיה שאושרה</li>
+          <li>פעולות שאינן כלולות בתכנית ובמתודולוגיה שאושרו – שינוי לאחר אישור מחייב תיקון כתב אישור</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CALCULATOR -->
+<section id="calc">
+  <div class="container">
+    <span class="eyebrow">כמה זה שווה לכם</span>
+    <h2 class="sec-title">מחשבון מענק ראשוני – מסלול 4.80</h2>
+    <div class="divider"></div>
+    <p class="sec-intro">הזינו את נתוני צריכת הדלק והיקף הלכידה המתוכנן, וקבלו אומדן ראשוני של המענק השנתי לאורך תקופת הסיוע, כולל בדיקת תקרת הבלו התוספתי.</p>
+    <div class="card">
+      <div class="calc-grid">
+        <div class="calc-form">
+          <div><label>סוג הדלק העיקרי</label>
+            <select id="fuel">
+              <option value="ng">גז טבעי</option>
+              <option value="lpg">גפ"מ</option>
+              <option value="hfo05">מזוט 0.5% גופרית</option>
+              <option value="hfo1">מזוט 1% גופרית</option>
+              <option value="coal">פחם</option>
+              <option value="petcoke">פטקוק</option>
+            </select>
+          </div>
+          <div><label>צריכה שנתית (טון)</label><input type="number" id="tons" value="20000" min="0" step="100"></div>
+          <div><label>פחמן שיטופל נטו בשנה (טון tCO2e, לאחר דליפות)</label><input type="number" id="treated" value="15000" min="0" step="100"></div>
+          <div><label>שנת תחילת הסיוע</label>
+            <select id="startYear"><option>2026</option><option>2027</option><option>2028</option></select>
+          </div>
+          <div><label>מספר שנות סיוע (עד 5, עד 2030)</label>
+            <select id="years"><option>5</option><option>4</option><option>3</option><option>2</option><option>1</option></select>
+          </div>
+          <label class="chk"><input type="checkbox" id="trade"> המפעל חשוף לתחרות בינלאומית ממדינות ללא מס פחמן (+2%)</label>
+          <p class="calc-note">* אומדן להמחשה בלבד לפי נספח 3 להוראה. שיעור המענק לטון פחמן מחושב לפי מס הפחמן התוספתי על גז טבעי, ללא תלות בסוג הדלק. סוג הדלק והצריכה משמשים לבדיקת סף ה־MMBTU ולתקרת הבלו התוספתי.</p>
+        </div>
+        <div class="calc-results">
+          <div class="res-head">
+            <h3>אומדן המענק</h3>
+            <span class="res-elig" id="eligMsg"></span>
+          </div>
+          <table class="res-table">
+            <thead><tr><th>שנה</th><th>₪ לטון פחמן</th><th>מענק מחושב</th><th>תקרת בלו תוספתי</th><th>מענק בפועל</th></tr></thead>
+            <tbody id="resBody"></tbody>
+          </table>
+          <div class="res-total"><span>סה"כ אומדן מענק לתקופה</span><b id="resTotal">₪ 0</b></div>
+          <p class="res-cap" id="capNote"></p>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
 <!-- PROCESS -->
 <section id="process">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="sec-eyebrow">כך זה עובד איתנו</span>
-      <h2>מהאבחון ועד המענק – בליווי מלא</h2>
-      <div class="divider"></div>
+  <div class="container">
+    <span class="eyebrow">איך זה עובד</span>
+    <h2 class="sec-title">התהליך – מבדיקת היתכנות ועד כסף בחשבון</h2>
+    <div class="divider"></div>
+    <div class="steps" style="margin-top:2.5rem;">
+      <div class="step reveal"><h4>בדיקת היתכנות</h4><p>ניתוח צריכת הדלקים, תחזית מס הבלו התוספתי ופוטנציאל הלכידה – והאם המסלול משתלם כלכלית למפעל.</p></div>
+      <div class="step reveal"><h4>תכנית פרויקט ומתודולוגיה</h4><p>בניית תכנית מפורטת ומתודולוגיית כימות לפי תקן בינלאומי מוכר (ISO, EPA, VCS ועוד) – הלב של הבקשה.</p></div>
+      <div class="step reveal"><h4>הגשה מקוונת</h4><p>פתיחת משתמש במערכת הרשות, צירוף כל המסמכים והאישורים, תשלום דמי טיפול והגשה במועד ההקצאה.</p></div>
+      <div class="step reveal"><h4>ועדה וכתב אישור</h4><p>דירוג תחרותי לפי היקף הפחמן המטופל. עם האישור – כתב אישור הקובע את תנאי הסיוע לכל התקופה.</p></div>
+      <div class="step reveal"><h4>דיווח ותשלום שנתי</h4><p>דיווח ביצוע תוך 60 יום מתום כל שנה, בליווי אישור רו"ח ואסמכתאות כימות – והמענק משולם תוך 90 יום.</p></div>
     </div>
-    <div class="steps reveal">
-      <div class="step"><span class="num">01</span><h4>אבחון זכאות</h4><p>בחינת עמידה בתנאי הסף, שיוך למסלול הנכון וחישוב Runway ראשוני – ללא עלות.</p></div>
-      <div class="step"><span class="num">02</span><h4>בניית התיק הפיננסי</h4><p>קצב הוצאות חודשי, משאבים זמינים, פילוח מו״פ והוצאות בישראל – לפי מתודולוגיית נוהל 200-08.</p></div>
-      <div class="step"><span class="num">03</span><h4>תוכנית המו״פ והתקציב</h4><p>טופס הבקשה, אקסל התקציב (גיליון מסלול מהיר, קוד שכר 20) וכלל הצרופות – שלמים ותקינים.</p></div>
-      <div class="step"><span class="num">04</span><h4>הגשה מקוונת</h4><p>הגשה באזור האישי, מעקב קליטה ומענה מהיר לדרישות השלמה של צוות הבדיקה.</p></div>
-      <div class="step"><span class="num">05</span><h4>ועדה והפעלת תיק</h4><p>ליווי עד ההחלטה, חתימה על כתב התחייבות, מקדמה של עד 35% ודיווחים תקופתיים.</p></div>
-    </div>
-    <p class="timeline-note reveal">בקשה שלמה ותקינה מקבלת תשובה תוך <b>20–30 ימי עסקים</b>. תקופת הביצוע מתחילה ב־1 בחודש ההגשה – לכן כל שבוע של דחייה הוא שבוע של Runway שנשרף.</p>
   </div>
 </section>
 
-<!-- CRITERIA -->
-<section id="criteria">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="sec-eyebrow">מה הוועדה בוחנת</span>
-      <h2>ארבעה היבטי הערכה</h2>
-      <div class="divider"></div>
+<!-- WHY ORK -->
+<section id="why">
+  <div class="container">
+    <span class="eyebrow">למה איתנו</span>
+    <h2 class="sec-title">הליווי של <span class="brand">O.R.K</span> – מקצה לקצה</h2>
+    <div class="divider"></div>
+    <div class="why-grid">
+      <div class="card reveal"><h3>המסלול הפיננסי</h3><p>בניית המודל הכלכלי המלא: תחזית צריכת דלקים ובלו תוספתי לשנים 2026–2030, אופטימיזציה של תקופת הסיוע, בדיקת תקרות ותוספת ה־2%, וניתוח כדאיות ההשקעה בלכידה מול המענק הצפוי.</p></div>
+      <div class="card reveal"><h3>הבקשה והמתודולוגיה</h3><p>הכנת תכנית הפרויקט, מתודולוגיית הכימות בפורמט הנדרש, תכנית הניטור וכל טבלאות הנתונים – ברמת הפירוט שהבודק המקצועי והוועדה מצפים לראות, ובאופן שממקסם את הדירוג התחרותי.</p></div>
+      <div class="card reveal"><h3>המעטפת המשפטית</h3><p>עו"ד רועי קמחי מלווה את ההיבטים המשפטיים: הצהרות מנהלים ומורשי חתימה, התחייבויות כתב האישור, דיון חוזר במידת הצורך, והגנה על המפעל לאורך תקופת הסיוע והביקורות.</p></div>
     </div>
-    <div class="crit-grid reveal">
-      <div class="crit"><span class="ico">🔬</span><h4>טכנולוגי</h4><p>רמת החדשנות והמורכבות של המוצר, האתגרים הטכנולוגיים והיתכנות התוכנית.</p></div>
-      <div class="crit"><span class="ico">📈</span><h4>עסקי</h4><p>פוטנציאל הצמיחה, גודל השוק וקצב גידולו, היתרון התחרותי ותיקוף השוק שבוצע.</p></div>
-      <div class="crit"><span class="ico">🇮🇱</span><h4>משקי</h4><p>התשואה העודפת לכלכלה הישראלית והפוטנציאל להתפתחות חברה שלמה בישראל.</p></div>
-      <div class="crit"><span class="ico">🧭</span><h4>יכולות המבקש</h4><p>יכולת ניהולית, הנדסית ושיווקית להשלים את התוכנית – וההישגים עד כה.</p></div>
-    </div>
-    <p class="cond-note reveal">בנוסף נבחנות: תרומת המענק לאופק השרידות, האיתנות הפיננסית להמשך הפעילות לאחר התוכנית (עדיפות לאופק ארוך יותר) והערך המוסף של בעלי מניות מהותיים (5% ומעלה).</p>
   </div>
 </section>
 
 <!-- CONTACT -->
 <section id="contact">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="sec-eyebrow">חלון ההגשה מוגבל</span>
-      <h2>בדיקת זכאות ראשונית – ללא עלות</h2>
-      <div class="divider"></div>
-    </div>
-    <div class="contact-grid reveal">
-      <div class="why">
-        <h3>למה O.R.K?</h3>
-        <ul>
-          <li>ניסיון של למעלה מ־20 שנה בליווי חברות מול משרדי ממשלה, רשות החדשנות ורמ״י.</li>
-          <li>בניית המסלול הפיננסי המלא: חישוב Runway לפי נוהל 200-08, פילוחי הוצאות, תחזיות ותקציב.</li>
-          <li>מעטפת משפטית פנימית – עו״ד רועי קמחי – לכתבי התחייבות, קניין רוחני ותאגידים קשורים.</li>
-          <li>הגשה "שלמה ותקינה" מהפעם הראשונה – כדי לא לאבד שבועות יקרים של Runway על השלמות.</li>
-        </ul>
+  <div class="container">
+    <span class="eyebrow">נתחיל בבדיקה</span>
+    <h2 class="sec-title">בדיקת זכאות והיתכנות – ללא עלות</h2>
+    <div class="divider"></div>
+    <p class="sec-intro">השאירו פרטים ונחזור אליכם עם ניתוח ראשוני: האם המפעל עומד בתנאי הסף, מהו פוטנציאל המענק, והאם שווה להיכנס למסלול.</p>
+    <form class="contact-form" id="leadForm">
+      <div class="form-row">
+        <div class="fg"><label for="lname">שם מלא *</label><input type="text" id="lname" required></div>
+        <div class="fg"><label for="lphone">טלפון *</label><input type="tel" id="lphone" required></div>
       </div>
-      <form id="leadForm" action="https://formsubmit.co/roeekim@gmail.com" method="POST">
-        <input type="hidden" name="_subject" value="ליד חדש מאתר ORK Runway">
-        <input type="hidden" name="_captcha" value="false">
-        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-        <div class="frow">
-          <div><label for="fname">שם מלא *</label><input id="fname" name="שם מלא" type="text" required placeholder="ישראל ישראלי"></div>
-          <div><label for="fphone">טלפון *</label><input id="fphone" name="טלפון" type="tel" required placeholder="050-0000000"></div>
-        </div>
-        <div class="frow">
-          <div><label for="fmail">דוא״ל</label><input id="fmail" name="דוא״ל" type="email" placeholder="name@company.com"></div>
-          <div><label for="fcompany">שם החברה</label><input id="fcompany" name="שם החברה" type="text" placeholder="שם החברה בע״מ"></div>
-        </div>
-        <div class="frow">
-          <div><label for="fage">ותק החברה</label>
-            <select id="fage" name="ותק החברה"><option value="">בחרו…</option><option>עד 3 שנים</option><option>3–15 שנים</option><option>מעל 15 שנים</option></select>
-          </div>
-          <div><label for="frun">Runway נוכחי (הערכה)</label>
-            <select id="frun" name="Runway נוכחי"><option value="">בחרו…</option><option>עד 6 חודשים</option><option>6–12 חודשים</option><option>מעל 12 חודשים</option><option>לא בטוחים</option></select>
-          </div>
-        </div>
-        <div><label for="fmsg">ספרו לנו בקצרה על החברה</label>
-          <textarea id="fmsg" name="פרטים נוספים" placeholder="תחום הפעילות, גיוסים אחרונים, היקף הוצאות שנתי משוער…"></textarea>
-        </div>
-        <button type="submit" class="submit">שלחו לבדיקת זכאות ←</button>
-        <a class="whatsapp" href="https://wa.me/972548061113?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%91%D7%93%D7%95%D7%A7%20%D7%96%D7%9B%D7%90%D7%95%D7%AA%20%D7%9C%D7%9E%D7%A1%D7%9C%D7%95%D7%9C%20Runway" target="_blank" rel="noopener">שלחו לנו הודעה ב־WhatsApp</a>
-        <p class="form-privacy">מסירת הפרטים היא מרצונכם ונועדה לצורך יצירת קשר ובדיקת זכאות. המידע יועבר באמצעות FormSubmit ויישמר בתיבת הדוא״ל של O.R.K. בשליחת הטופס אתם מאשרים את <a href="#" data-dialog="privacyDialog">מדיניות הפרטיות</a>.</p>
-      </form>
-    </div>
+      <div class="form-row">
+        <div class="fg"><label for="lcompany">שם המפעל / החברה</label><input type="text" id="lcompany"></div>
+        <div class="fg"><label for="lemail">דואר אלקטרוני</label><input type="email" id="lemail"></div>
+      </div>
+      <div class="fg"><label for="lfuel">אילו דלקים המפעל צורך?</label>
+        <select id="lfuel">
+          <option value="">בחרו...</option>
+          <option>גז טבעי</option><option>מזוט</option><option>גפ"מ</option><option>פחם / פטקוק</option><option>שילוב של כמה דלקים</option><option>לא בטוח</option>
+        </select>
+      </div>
+      <div class="fg"><label for="lmsg">ספרו לנו בקצרה על המפעל והתהליך</label><textarea id="lmsg" placeholder="תחום הפעילות, היקף צריכת דלקים משוער, האם קיימת או מתוכננת מערכת לכידת פחמן..."></textarea></div>
+      <button type="submit" class="form-submit">שלחו פנייה לבדיקת זכאות ←</button>
+      <div class="success-msg" id="leadSuccess">✓ הפנייה נשלחה! נחזור אליכם בהקדם עם ניתוח ראשוני.</div>
+    </form>
   </div>
 </section>
 
 <footer>
-  <div class="foot-top">
-    <div class="foot-logo"><span class="ltr">O.R.K</span></div>
-    <p class="foot-copy">© 2026 <span class="ltr">O.R.K</span> יעוץ כלכלי ויזמות. כל הזכויות שמורות.</p>
+  <div class="foot-inner">
+    <div class="footer-logo"><span class="brand">O.R.K</span></div>
+    <p class="foot-copy">© 2026 <span class="brand">O.R.K</span> יעוץ כלכלי ויזמות. כל הזכויות שמורות.</p>
   </div>
-  <div class="legal-links"><a href="#" data-dialog="privacyDialog">מדיניות פרטיות ועוגיות</a><a href="#" data-dialog="termsDialog">תנאי שימוש</a><a href="#" data-dialog="accessDialog">הצהרת נגישות</a></div>
   <p class="disclaimer">
-    המידע בעמוד זה מבוסס על פרסומי רשות החדשנות ונהלי מסלול הטבה מס׳ 1 – קרן המו״פ ונוהל 200-08, נכון למועד העדכון,
-    ומהווה מידע כללי בלבד. אין בו משום ייעוץ משפטי, פיננסי או התחייבות לאישור מענק. תנאי הזכאות, השיעורים והתקרות
-    כפופים להוראות המסלול, לנהליו ולהחלטות ועדת המחקר. בכל מקרה של סתירה – גוברות הוראות רשות החדשנות.
+    האמור בעמוד זה הינו תמצית מידע כללית בלבד ואינו מהווה ייעוץ משפטי, מס או השקעות ואינו נוסח מחייב. הנוסח המחייב הוא הוראת מנכ"ל 4.80 המלאה על נספחיה, נהלי הרשות להשקעות והתשובות שפורסמו באתר המשרד. מועדי ההקצאה, התקציב ותנאי המסלול כפופים לפרסומי הרשות להשקעות מעת לעת. שיעורי המס והחישובים במחשבון מבוססים על נספח 3 להוראה והינם להמחשה בלבד.
   </p>
 </footer>
 
-<dialog class="legal" id="privacyDialog">
-  <button class="close-dialog" type="button">סגירה</button><h2>מדיניות פרטיות ועוגיות</h2>
-  <p>עודכן לאחרונה: 2 באוגוסט 2026. בעל השליטה במידע הוא O.R.K יעוץ כלכלי ויזמות. לפניות בנושא פרטיות: <a href="mailto:roeekim@gmail.com">roeekim@gmail.com</a>.</p>
-  <h3>המידע שאנו אוספים ומטרותיו</h3><p>בעת מילוי הטופס עשויים להיאסף שם, טלפון, דוא״ל, שם חברה ופרטים שתבחרו למסור. מסירת המידע אינה חובה חוקית, אך בלעדיו לא נוכל לחזור אליכם. המידע ישמש למענה לפנייה, בדיקת התאמה לשירות, תיאום שיחה וניהול הקשר העסקי.</p>
-  <h3>העברת מידע ושמירתו</h3><p>הטופס מופעל באמצעות FormSubmit, ולכן המידע מועבר דרך שירות זה אל תיבת Gmail של O.R.K. מידע עשוי להימסר לספקים טכנולוגיים הנדרשים להפעלת האתר והדוא״ל, או לרשות מוסמכת כאשר קיימת חובה בדין. המידע יישמר רק למשך הזמן הנדרש למטרות אלה ולצרכים משפטיים סבירים.</p>
-  <h3>זכויותיכם</h3><p>ניתן לפנות אלינו כדי לבקש לעיין במידע, לתקנו או למחקו, בכפוף לדין. אין למסור בטופס מידע רפואי, פיננסי, סיסמאות או מידע רגיש שאינו נחוץ.</p>
-  <h3>עוגיות וטכנולוגיות מקומיות</h3><p>האתר אינו מפעיל כלי פרסום או אנליטיקה. הוא משתמש באחסון מקומי חיוני כדי לזכור את בחירת העוגיות והעדפות הנגישות. גופני Google עשויים ליצור חיבור לשרתי Google ולקבל נתונים טכניים כגון כתובת IP. ניתן לחסום אחסון או משאבים חיצוניים בהגדרות הדפדפן.</p>
-</dialog>
-<dialog class="legal" id="termsDialog">
-  <button class="close-dialog" type="button">סגירה</button><h2>תנאי שימוש</h2>
-  <p>השימוש באתר מהווה הסכמה לתנאים אלה. האתר מספק מידע כללי בלבד ואינו מהווה ייעוץ משפטי, פיננסי, חשבונאי או התחייבות לזכאות, לקבלת מענק או לתוצאה כלשהי.</p>
-  <p>המשתמש אחראי לבדוק את המידע מול המקורות הרשמיים ולהימנע משימוש בלתי חוקי באתר. התכנים והעיצוב מוגנים בזכויות O.R.K או בעלי הזכויות הרלוונטיים, ואין להעתיקם או לעשות בהם שימוש מסחרי ללא רשות.</p>
-  <p>האתר ושירותי צד שלישי מוצעים כפי שהם. O.R.K אינה אחראית לתקלות, להפסקות שירות, לקישורים חיצוניים או לנזק עקיף, בכפוף לכל דין. הדין החל הוא דין מדינת ישראל וסמכות השיפוט תהיה לבתי המשפט המוסמכים בישראל.</p>
-</dialog>
-<dialog class="legal" id="accessDialog">
-  <button class="close-dialog" type="button">סגירה</button><h2>הצהרת נגישות</h2>
-  <p>אנו פועלים לשפר את נגישות האתר ולאפשר שימוש נוח לאנשים עם מוגבלות. באתר קיימים מבנה כותרות, תמיכה במקלדת, התאמה למסכים שונים וכלי להגדלת טקסט, ניגודיות והדגשת קישורים.</p>
-  <p>הכלי אינו מבטיח לבדו עמידה מלאה בתקן ישראלי 5568. אם נתקלתם בקושי, פנו אל רועי קמחי בטלפון <a href="tel:+972548061113">054-8061113</a> או בדוא״ל <a href="mailto:roeekim@gmail.com">roeekim@gmail.com</a>, בצירוף תיאור התקלה והעמוד הרלוונטי.</p>
-</dialog>
-
-<button class="access-btn" id="accessBtn" type="button" aria-label="פתיחת תפריט נגישות" aria-expanded="false">♿</button>
-<div class="access-panel" id="accessPanel" role="dialog" aria-label="אפשרויות נגישות">
-  <h3>אפשרויות נגישות</h3><button type="button" data-a11y="large">הגדלת טקסט</button><button type="button" data-a11y="contrast">ניגודיות גבוהה</button><button type="button" data-a11y="links">הדגשת קישורים</button><button type="button" data-a11y="reset">איפוס התאמות</button>
-</div>
-<div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="העדפות עוגיות"><strong>פרטיות ועוגיות</strong><p>האתר משתמש באחסון מקומי חיוני לשמירת העדפות. אין באתר עוגיות פרסום או אנליטיקה.</p><div class="cookie-actions"><button class="cookie-accept" type="button" data-cookie="accept">מאשר/ת</button><button class="cookie-reject" type="button" data-cookie="reject">המשך ללא אחסון העדפות</button><button type="button" data-dialog="privacyDialog">למדיניות המלאה</button></div></div>
-
 <script>
-  // Reveal on scroll
-  const obs = new IntersectionObserver(es => es.forEach((e,i)=>{ if(e.isIntersecting){ setTimeout(()=>e.target.classList.add('visible'), i*70); obs.unobserve(e.target);} }), {threshold:.1});
-  document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+// ===== Reveal on scroll =====
+const reveals=document.querySelectorAll('.reveal');
+const obs=new IntersectionObserver(es=>{es.forEach((e,i)=>{if(e.isIntersecting)setTimeout(()=>e.target.classList.add('visible'),i*70)})},{threshold:.1});
+reveals.forEach(el=>obs.observe(el));
 
-  // Track selector
-  const state = {age:null, spend:null};
-  const verdict = document.getElementById('verdict');
-  document.querySelectorAll('.selector .q').forEach(q=>{
-    q.addEventListener('click', e=>{
-      const btn = e.target.closest('.chip'); if(!btn) return;
-      q.querySelectorAll('.chip').forEach(c=>c.classList.remove('on'));
-      btn.classList.add('on');
-      state[q.dataset.q] = btn.dataset.v;
-      render();
-    });
-  });
-  function render(){
-    if(!state.age || !state.spend) return;
-    const start = document.getElementById('card-start'), growth = document.getElementById('card-growth');
-    start.classList.remove('hl'); growth.classList.remove('hl');
-    let txt;
-    if(state.age==='young' && state.spend==='low'){
-      txt = 'הכיוון: <strong>מסלול חברות מתחילות</strong> – תקרת מענק 2M ₪, בכפוף לעמידה ביתר תנאי הסף (כולל מימון משלים).';
-      start.classList.add('hl');
-    } else {
-      txt = 'הכיוון: <strong>מסלול חברות צמיחה מוקדמת (Early Growth)</strong> – תקרת מענק 15M ₪, בכפוף לעמידה ביתר תנאי הסף.';
-      growth.classList.add('hl');
-    }
-    verdict.innerHTML = txt + ' <a href="#contact" style="color:var(--gold)">בדקו איתנו זכאות מלאה ←</a>';
-    verdict.classList.add('show');
+// ===== Calculator data (נספח 3 להוראה) =====
+// מס פחמן תוספתי לטון דלק (₪/טון דלק) ביחס ל-2024
+const addlTaxPerTonFuel={
+  ng:     {2025:15.254,2026:37.052,2027:64.040,2028:99.332,2029:135.662,2030:180.296},
+  lpg:    {2025:48.688,2026:114.082,2027:196.084,2028:305.074,2029:413.026,2030:549.004},
+  hfo05:  {2025:78.496,2026:194.752,2027:340.072,2028:534.178,2029:727.246,2030:970.138},
+  hfo1:   {2025:1195.384,2026:1312.678,2027:1457.998,2028:1651.066,2029:1845.172,2030:2088.064},
+  coal:   {2025:37.586,2026:87.410,2027:149.690,2028:232.730,2029:315.770,2030:419.570},
+  petcoke:{2025:63.180,2026:154.524,2027:267.666,2028:420.252,2029:571.800,2030:761.754}
+};
+// ₪ לטון פחמן מטופל = מס תוספתי גז טבעי / 2.78 (נוסחת סעיף 6.1)
+const grantPerTonCO2={2025:5.487,2026:13.328,2027:23.036,2028:35.731,2029:48.799,2030:64.855};
+// המרת MMBTU לטון דלק (נספח 3); פחם/פטקוק – בדיקה פרטנית
+const mmbtuPerTon={ng:58.15,lpg:51.689,hfo05:46.52,hfo1:46.52};
+const MMBTU_MIN=3489;
+const fmt=n=>'₪ '+Math.round(n).toLocaleString('en-US');
+
+function recalc(){
+  const fuel=document.getElementById('fuel').value;
+  const tons=parseFloat(document.getElementById('tons').value)||0;
+  const treated=parseFloat(document.getElementById('treated').value)||0;
+  const start=parseInt(document.getElementById('startYear').value);
+  const nYears=parseInt(document.getElementById('years').value);
+  const trade=document.getElementById('trade').checked?1.02:1;
+
+  // בדיקת סף MMBTU
+  const eligEl=document.getElementById('eligMsg');
+  if(mmbtuPerTon[fuel]){
+    const mmbtu=tons*mmbtuPerTon[fuel];
+    if(mmbtu>=MMBTU_MIN){eligEl.textContent='✓ עומד בסף '+MMBTU_MIN.toLocaleString()+' MMBTU';eligEl.className='res-elig ok';}
+    else{eligEl.textContent='✕ מתחת לסף המינימלי ('+Math.round(mmbtu).toLocaleString()+' MMBTU)';eligEl.className='res-elig bad';}
+  }else{eligEl.textContent='בדיקת סף MMBTU לפחם/פטקוק – פרטנית';eligEl.className='res-elig';}
+
+  const body=document.getElementById('resBody');
+  body.innerHTML='';
+  let total=0,capped=false;
+  for(let i=0;i<nYears;i++){
+    const y=start+i;
+    if(y>2030)break;
+    const rate=grantPerTonCO2[y];
+    const raw=treated*rate*trade;
+    const cap=tons*addlTaxPerTonFuel[fuel][y];
+    const actual=Math.min(raw,cap);
+    if(raw>cap)capped=true;
+    total+=actual;
+    body.insertAdjacentHTML('beforeend',
+      `<tr><td>${y}</td><td class="num">${rate.toFixed(2)}</td><td class="num">${fmt(raw)}</td><td class="num">${fmt(cap)}</td><td class="num" style="color:var(--gold-light)">${fmt(actual)}</td></tr>`);
   }
+  document.getElementById('resTotal').textContent=fmt(total);
+  document.getElementById('capNote').textContent=capped
+    ?'שימו לב: בחלק מהשנים המענק המחושב חורג מתקרת הבלו התוספתי ולכן נחתך לגובה התקרה. כדאי לבחון פריסה שונה של תקופת הסיוע – זה בדיוק חלק מבניית המסלול הפיננסי שאנחנו עושים.'
+    :'המענק המחושב נמוך מתקרת הבלו התוספתי בכל השנים – מלוא ההפחתה מזכה במענק.';
+}
+['fuel','tons','treated','startYear','years','trade'].forEach(id=>document.getElementById(id).addEventListener('input',recalc));
+recalc();
 
-  // Legal dialogs
-  document.querySelectorAll('[data-dialog]').forEach(link=>link.addEventListener('click', e=>{
-    e.preventDefault(); document.getElementById(link.dataset.dialog).showModal();
-  }));
-  document.querySelectorAll('.close-dialog').forEach(btn=>btn.addEventListener('click', ()=>btn.closest('dialog').close()));
-
-  // Accessibility controls
-  const accessBtn=document.getElementById('accessBtn'), accessPanel=document.getElementById('accessPanel');
-  accessBtn.addEventListener('click',()=>{const open=accessPanel.classList.toggle('open');accessBtn.setAttribute('aria-expanded',open);});
-  const applyA11y=()=>{const prefs=JSON.parse(localStorage.getItem('orkA11y')||'{}');document.body.classList.toggle('a11y-large',!!prefs.large);document.body.classList.toggle('a11y-contrast',!!prefs.contrast);document.body.classList.toggle('a11y-links',!!prefs.links);};
-  document.querySelectorAll('[data-a11y]').forEach(btn=>btn.addEventListener('click',()=>{let prefs=JSON.parse(localStorage.getItem('orkA11y')||'{}');const key=btn.dataset.a11y;if(key==='reset')prefs={};else prefs[key]=!prefs[key];localStorage.setItem('orkA11y',JSON.stringify(prefs));applyA11y();}));
-  applyA11y();
-
-  // Cookie/local-storage notice
-  const cookieBanner=document.getElementById('cookieBanner');
-  if(!localStorage.getItem('orkCookieChoice'))cookieBanner.classList.add('show');
-  document.querySelectorAll('[data-cookie]').forEach(btn=>btn.addEventListener('click',()=>{if(btn.dataset.cookie==='accept')localStorage.setItem('orkCookieChoice','accepted');cookieBanner.classList.remove('show');}));
-
+// ===== Lead form (mailto – להחליף ב-webhook בפרודקשן) =====
+document.getElementById('leadForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const g=id=>document.getElementById(id).value;
+  const bodyTxt=['פנייה חדשה – מסלול 4.80 לכידת פחמן','שם: '+g('lname'),'טלפון: '+g('lphone'),'חברה: '+g('lcompany'),'אימייל: '+g('lemail'),'דלקים: '+g('lfuel'),'פרטים: '+g('lmsg')].join('\n');
+  window.location.href='mailto:leads@ork.co.il?subject='+encodeURIComponent('ליד חדש – הוראת מנכ"ל 4.80')+'&body='+encodeURIComponent(bodyTxt);
+  document.getElementById('leadSuccess').style.display='block';
+  e.target.reset();
+});
 </script>
 </body>
 </html>
